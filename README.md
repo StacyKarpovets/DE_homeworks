@@ -160,7 +160,7 @@ flowchart LR
     CHECK["Verify<br/>6 проверок raw / mart"]
 
     API -->|JSON| EXT
-    EXT -->|list[dict]| RAW
+    EXT -->|list of dicts| RAW
     RAW -->|SELECT payload| TRN
     TRN -->|COPY в staging + upsert| MART
     RAW -->|сверка| CHECK
