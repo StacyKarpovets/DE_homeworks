@@ -1,8 +1,10 @@
-# ДЗ-1. ETL-пайплайн Gutendex → PostgreSQL (raw + mart)
+# ДЗ-1. ELT-пайплайн Gutendex → PostgreSQL (raw → mart)
 
-Первый ETL-проект: Jupyter Notebook постранично забирает книги из публичного REST API
-[Gutendex](https://gutendex.com/), приводит данные в плоскую витрину и загружает их в PostgreSQL,
-поднятый в Docker. Загрузка идемпотентная, с retry, логированием и fallback на локальный снимок API.
+Первый ELT-проект: Jupyter Notebook постранично забирает книги из публичного REST API
+[Gutendex](https://gutendex.com/), сохраняет исходный JSON в `raw`, строит из него плоскую
+витрину `mart` и загружает всё в PostgreSQL, поднятый в Docker. Загрузка идемпотентная,
+с retry, логированием, fallback на локальный снимок API и шестью проверками консистентности
+`raw`/`mart`.
 
 ![Результат выполнения ноутбука](docs/notebook_output.png)
 
@@ -23,7 +25,7 @@
 ### Почему Gutendex
 
 Это настоящий внешний API с пагинацией и богатыми вложенными объектами: авторы, темы, языки,
-форматы файлов. На таких данных хорошо видно все стадии ETL — обход страниц, разворачивание
+форматы файлов. На таких данных хорошо видно все стадии пайплайна — обход страниц, разворачивание
 массивов, нормализацию связей и загрузку в несколько таблиц. Ключ не нужен, поэтому проект
 воспроизводится одной командой.
 
@@ -95,8 +97,12 @@
 
 Проект использует два слоя:
 
-- **`raw`** — исходный JSON книги без изменений (JSONB), чтобы можно было переиграть загрузку;
-- **`mart`** — плоская витрина и нормализованные связи для аналитики.
+- **`raw`** — исходный JSON книги без изменений (JSONB); это снимок текущего запуска;
+- **`mart`** — плоская витрина и нормализованные связи, построенные **из `raw`**.
+
+`mart` не собирается из памяти параллельно с `raw`: сначала фиксируем `raw`, затем читаем его
+обратно и строим витрину. Оба слоя очищаются от книг, выпавших из текущего среза, поэтому
+описывают один и тот же набор `book_id`.
 
 DDL создаётся автоматически при первом старте контейнера из [`init/init.sql`](init/init.sql).
 
@@ -156,24 +162,25 @@ DDL создаётся автоматически при первом старт
 flowchart LR
     API["Gutendex API<br/>GET /books/?page=N<br/>79 827 книг"]
     EXT["Extract<br/>11 страниц × 32<br/>tenacity retry + cache fallback"]
-    TRN["Transform<br/>pandas: авторы, темы,<br/>языки, форматы, счётчики"]
-    RAW["raw.gutendex_books<br/>JSONB"]
+    RAW["raw.gutendex_books<br/>JSONB · снимок запуска"]
+    TRN["Transform<br/>pandas: читает payload из raw"]
     MART["mart.books<br/>mart.book_authors<br/>mart.book_subjects"]
-    CHECK["Verify<br/>COUNT(*) + топ-5"]
+    CHECK["Verify<br/>6 проверок raw / mart"]
 
     API -->|JSON| EXT
-    EXT -->|list[dict]| TRN
-    TRN -->|COPY в staging + upsert| RAW
+    EXT -->|list[dict]| RAW
+    RAW -->|SELECT payload| TRN
     TRN -->|COPY в staging + upsert| MART
+    RAW -->|сверка| CHECK
     MART --> CHECK
 ```
 
 Текстовая схема:
 
 ```
-Gutendex API ──(11 страниц JSON)──► Extract ──► Transform ──► Load ──► PostgreSQL
-   REST, без ключа                  requests     pandas        COPY+upsert   raw + mart
-                                   tenacity                    одна транзакция
+Gutendex API ──(11 страниц JSON)──► Extract ──► Load raw ──► Transform ──► Load mart ──► Verify
+   REST, без ключа                  requests     COPY+upsert   читает raw    COPY+upsert   6 проверок
+                                   tenacity       raw JSON      pandas         mart       raw ↔ mart
 ```
 
 ---
@@ -297,6 +304,16 @@ ORDER BY download_count DESC
 LIMIT 5;"
 ```
 
+Быстрая проверка консистентности (должно быть `0`):
+
+```bash
+docker compose exec postgres psql -U books_etl -d books_dw -c "
+SELECT COUNT(*) AS id_mismatches
+FROM raw.gutendex_books r
+FULL OUTER JOIN mart.books m USING (book_id)
+WHERE r.book_id IS NULL OR m.book_id IS NULL;"
+```
+
 ### Шаг 7. Остановить
 
 ```bash
@@ -314,15 +331,26 @@ docker compose down -v       # удалить данные, init.sql выпол�
 Фактический вывод (ноутбук выполнен сверху вниз, без ручных правок):
 
 ```text
-2026-12-01 07:13:24 | INFO | extract: done, catalog=79827, pages_loaded=11, books=352, cache_hits=0
-2026-12-01 07:13:24 | INFO | transform: books=352, authors=346, subjects=1285, languages=9, max_downloads=208430
-2026-12-01 07:13:25 | INFO | load: {'raw_rows': 352, 'books': 352, 'authors': 346, 'subjects': 1285}
+2026-12-01 07:43:39 | INFO | load_raw: sent=352, raw_total=352
+2026-12-01 07:43:39 | INFO | transform: read 352 payloads from raw.gutendex_books
+2026-12-01 07:43:39 | INFO | transform: books=352, authors=346, subjects=1285, languages=9, max_downloads=208430
+2026-12-01 07:43:39 | INFO | load_mart: {'books': 352, 'authors': 346, 'subjects': 1285}
+2026-12-01 07:43:39 | INFO | verify: raw=352, mart=352, mismatches=0
 ```
 
 ```text
 ### Сводка
-   raw_rows  books  authors  subjects  max_downloads
-0       352    352      346      1285         208430
+   raw_rows  mart_books  authors  subjects  max_downloads
+0       352         352      346      1285         208430
+
+### Консистентность raw / mart
+       check_name  mismatches
+0    book_id sets           0
+1     book fields           0
+2     author rows           0
+3    subject rows           0
+4   author values           0
+5  subject values           0
 
 ### Первые 5 строк (ORDER BY book_id)
    book_id                                              title                 primary_author language  download_count  subject_count  has_epub
@@ -341,8 +369,16 @@ docker compose down -v       # удалить данные, init.sql выпол�
 4     1661        The Adventures of Sherlock Holmes              Doyle, Arthur Conan       en           96353              3
 ```
 
-**Идемпотентность проверена повторным запуском:** второй прогон дал те же
-`352` книги, `346` авторов и `1 285` тем; `COUNT(DISTINCT book_id) = 352`, дубликатов нет.
+**Идемпотентность и консистентность проверены повторным запуском:** второй прогон дал те же
+`352` книги, `346` авторов и `1 285` тем; все шесть проверок `raw`/`mart` — по `0` расхождений.
+`raw` и `mart` описывают один и тот же снимок, а не «исторический raw + текущий mart».
+
+### Почему `raw` и `mart` консистентны
+
+- `raw` и `mart.books` очищаются от книг вне текущего среза — множества `book_id` совпадают.
+- `mart` строится не из памяти, а из `SELECT payload FROM raw.gutendex_books`.
+- В конце ноутбука выполняются 6 проверок; любая ненулевая — `RuntimeError`.
+- Проверяются не только счётчики, но и значения: поля книги, имена/годы авторов, темы.
 
 ---
 
@@ -352,12 +388,16 @@ docker compose down -v       # удалить данные, init.sql выпол�
   при `ConnectionError`, `Timeout`, `429` и `5xx`. Если страница так и не открылась,
   используется её снимок из `fixtures/gutendex/` — с явным предупреждением в логе.
   Основной путь всегда API; снимок нужен только из-за нестабильности Gutendex.
-- **Transform.** `pandas`: разворачиваем `authors`, `subjects`, `languages`, `formats`;
-  считаем `author_count`, `subject_count`, `has_epub`, `has_html`; приводим годы к `smallint`,
-  отбрасываем дубликаты по `id` и строки без `title`.
-- **Load.** `COPY` в временные staging-таблицы + `INSERT ... ON CONFLICT` в `raw` и `mart`.
-  Книги, выпавшие из текущего среза, удаляются из `mart.books` (каскадом чистятся связи).
-  Авторы и темы для загруженных книг перезаписываются. Всё — в одной транзакции.
+- **Load raw.** `COPY` в staging + upsert в `raw.gutendex_books`. Книги, которых нет в новой
+  порции, удаляются: `raw` — снимок текущего запуска, а не бесконечный архив.
+- **Transform.** Читаем `payload` из `raw.gutendex_books` и строим `books`, `authors`, `subjects`.
+  `pandas` разворачивает массивы, считает `author_count`, `subject_count`, `has_epub`, `has_html`,
+  приводит годы к `smallint`, отбрасывает дубликаты по `id` и строки без `title`.
+- **Load mart.** `COPY` в staging + `INSERT ... ON CONFLICT` в `mart.books`; книги вне текущего
+  среза удаляются, авторы и темы для загруженных книг перезаписываются. Каждый слой загружается
+  в своей транзакции; повторный запуск доводит оба слоя до одного состояния.
+- **Verify.** Шесть проверок: совпадение `book_id`, полей книги, количества и значений авторов,
+  количества и значений тем. При любом расхождении ноутбук падает с `RuntimeError`.
 - **Ошибки и логи.** Подключения к API и Postgres обёрнуты в `try/except`; ошибки попадают
   в `logs/gutendex_etl.log` с контекстом. При отсутствии обязательных переменных в `.env`
   ноутбук останавливается с подсказкой.
