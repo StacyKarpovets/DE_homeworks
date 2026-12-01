@@ -1,0 +1,18 @@
+# Секреты
+.env
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.egg-info/
+
+# Данные и логи
+data/
+logs/
+*.log
+
+# OS
+.DS_Store
