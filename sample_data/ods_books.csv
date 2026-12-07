@@ -1,0 +1,353 @@
+book_id,title,primary_author,author_count,birth_year,death_year,language,subject_count,download_count,is_copyright,media_type,has_epub,has_html,source_batch_id,source_hash,updated_at
+10,The King James Version of the Bible,,0,,,en,1,24756,f,Text,t,t,1,d25aee495045c05a132e750680c7b6504a47e00e56816c2ab898289e96b8ee71,2026-11-01 00:00:00+00
+11,Alice's Adventures in Wonderland,"Carroll, Lewis",1,1832,1898,en,4,121623,f,Text,t,t,1,fcc22f60222dd44f01af7bac2f24054bd6e93f543ade772654769dcae62f5684,2026-11-01 00:00:00+00
+12,Through the Looking-Glass,"Carroll, Lewis",1,1832,1898,en,4,15769,f,Text,t,t,2,52e6fb5149dad3cb063c5343bdb22e434c2987323d4f100effdb7ff5401473bf,2026-11-15 00:00:00+00
+16,Peter Pan : $b [Peter and Wendy],"Barrie, J. M. (James Matthew)",1,1860,1937,en,5,25701,f,Text,t,t,1,62ccce55efa26ad0bbd202de9361e66f10d1b729d8032fe8a967acd923bc9fd3,2026-11-01 00:00:00+00
+23,"Narrative of the Life of Frederick Douglass, an American Slave","Douglass, Frederick",1,1818,1895,en,4,42092,f,Text,t,t,1,0ee2807423a06237c99c732936a72c6e9d6307750766305495eb5c0c96b4aa45,2026-11-01 00:00:00+00
+35,The Time Machine,"Wells, H. G. (Herbert George)",1,1866,1946,en,3,27738,f,Text,t,t,1,7b72146511ffbcec4b70368a6249834df968d0ddc1bcf7cdfffb54226ea76ab4,2026-11-01 00:00:00+00
+36,The war of the worlds,"Wells, H. G. (Herbert George)",1,1866,1946,en,7,17678,f,Text,t,t,2,630f0e3a1f9934802a1b92bda7c03eb8d25bec016c476f6f50c7161623bde8b5,2026-11-15 00:00:00+00
+41,The Legend of Sleepy Hollow,"Irving, Washington",1,1783,1859,en,2,31979,f,Text,t,t,1,ad7238d666df6299c4a35567b20da6235b99f00b0c3893e595cb2d55de9201f0,2026-11-01 00:00:00+00
+42,The strange case of Dr. Jekyll and Mr. Hyde,"Stevenson, Robert Louis",1,1850,1894,en,7,24650,f,Text,t,t,1,bbbc93d3fee827a517da07d4da728ab68be55e9b7a0c886409997df2303c60c5,2026-11-01 00:00:00+00
+43,The strange case of Dr. Jekyll and Mr. Hyde,"Stevenson, Robert Louis",1,1850,1894,en,7,71859,f,Text,t,t,1,2c74f8cf6216e326a74b1fcc3fcafc3030960670d136b0d15985c6e65491510c,2026-11-01 00:00:00+00
+45,Anne of Green Gables,"Montgomery, L. M. (Lucy Maud)",1,1874,1942,en,9,31124,f,Text,t,t,1,270ed62515e06efd963eb9ad6361a5e9fb4f3abdb8dfc75f1cb12859481a4855,2026-11-01 00:00:00+00
+46,A Christmas Carol in Prose; Being a Ghost Story of Christmas,"Dickens, Charles",1,1812,1870,en,7,28618,f,Text,t,t,1,5e17713375537c82ff48feb35096795ee76b9d4640d13e00216f52a35dc8ed40,2026-11-01 00:00:00+00
+55,The Wonderful Wizard of Oz,"Baum, L. Frank (Lyman Frank)",1,1856,1919,en,14,38574,f,Text,t,t,1,693f7623c4f08fcf96d53c1405512be448464cff1cdc2fd62ff59ca6e7f28566,2026-11-01 00:00:00+00
+72,"Thuvia, maid of Mars","Burroughs, Edgar Rice",1,1875,1950,en,3,17092,f,Text,t,t,2,e45b7d638b171aacdb04218b49225a3c8b86b44b1ae79bae007d306dc585b4b7,2026-11-15 00:00:00+00
+74,"The Adventures of Tom Sawyer, Complete","Twain, Mark",1,1835,1910,en,10,42779,f,Text,t,t,1,87db8552656c062f4cbd50e70af55345316725a2340e6f9659db123990136e78,2026-11-01 00:00:00+00
+76,Adventures of Huckleberry Finn,"Twain, Mark",1,1835,1910,en,11,36044,f,Text,t,t,1,1c4e90a5cb794e6ac724dbf0847dd0e3c508f3dad4b73065e9e68414f3909616,2026-11-01 00:00:00+00
+79,Terminal Compromise,"Schwartau, Winn",1,1952,,en,4,16517,t,Text,t,t,2,ea41fce680490da83d666e45d0566bb5870645acdd3f5dd52bc262ad3d6072a2,2026-11-15 00:00:00+00
+84,"Frankenstein; or, The modern Prometheus","Shelley, Mary Wollstonecraft",1,1797,1851,en,7,183729,f,Text,t,t,2,ac696440b7dcf659fea174aa5f3b820328f6c8635519faacbed8c393832abaad,2026-11-15 00:00:00+00
+98,A Tale of Two Cities,"Dickens, Charles",1,1812,1870,en,9,50704,f,Text,t,t,1,aa98e205ae2c26388aa31f846e1c7dc228e54a478151863e7b8a9c660d4cc47d,2026-11-01 00:00:00+00
+100,The Complete Works of William Shakespeare,"Shakespeare, William",1,1564,1616,en,1,76146,f,Text,t,t,1,5ef9d72504687b225943695beb7199f4cc9954faac069e6de5e1aaf4e75d9778,2026-11-01 00:00:00+00
+103,Around the World in Eighty Days,"Verne, Jules",1,1828,1905,en,2,20292,f,Text,t,t,2,ed236fb50ee342a13713a2c400b88588065a519f3495588c1d77582040374b95,2026-11-15 00:00:00+00
+105,Persuasion,"Austen, Jane",1,1775,1817,en,10,18808,f,Text,t,t,2,d2ec8c00e53eef6bc136782a5679415312430eb1cc0068a514a8a7f5e56e8c8e,2026-11-15 00:00:00+00
+108,The Return of Sherlock Holmes,"Doyle, Arthur Conan",1,1859,1930,en,3,24396,f,Text,t,t,2,6cc8dcbd78024acd2a3fd63f6c707d3e2c9308f80182ab14a590943e6b8cdda8,2026-11-15 00:00:00+00
+113,The Secret Garden,"Burnett, Frances Hodgson",1,1849,1924,en,4,20257,f,Text,t,t,2,4f8ff80d9dc57cf983b37fa9d1faef34471c4f5e3b351f6015c51fe73cc0437e,2026-11-15 00:00:00+00
+120,Treasure Island,"Stevenson, Robert Louis",1,1850,1894,en,4,31688,f,Text,t,t,1,5ae5eb0af4ecfd522e9ff566855c790115ff70a97883877a1c34cc44aeb2a7be,2026-11-01 00:00:00+00
+132,The Art of War,"Sunzi, active 6th century B.C.",1,,,en,2,20613,f,Text,t,t,2,b2cf1c176466ae536941fb2091ab91fe64332c5a0d74ce340206099885505517,2026-11-15 00:00:00+00
+135,Les Misérables,"Hugo, Victor",1,1802,1885,en,5,19245,f,Text,t,t,2,874b5dea2f1d0ed4475612cbe76be844f45bc091a1ed300b8be48215028eed7d,2026-11-15 00:00:00+00
+145,Middlemarch,"Eliot, George",1,1819,1880,en,8,70535,f,Text,t,t,1,1b1823ff71beb5d320920c903a5c0e111d1da165030b1622bc4c4da47cdda55d,2026-11-01 00:00:00+00
+147,Common Sense,"Paine, Thomas",1,1737,1809,en,3,14772,f,Text,t,t,2,52bb1e22691eef5c81282da97e300507a4dedbf307bf6bf6ba750cf689019428,2026-11-15 00:00:00+00
+155,The Moonstone,"Collins, Wilkie",1,1824,1889,en,6,21740,f,Text,t,t,2,cd6287aa1ed00a8dd991899022424358da5a684200671dd42c1d6dbb7472f703,2026-11-15 00:00:00+00
+158,Emma,"Austen, Jane",1,1775,1817,en,8,24182,f,Text,t,t,2,27114d3d0e5db5b2dec5983524602bffe323ec81c0b8df1112cd6b54a9844f7f,2026-11-15 00:00:00+00
+160,"The Awakening, and Selected Short Stories","Chopin, Kate",1,1850,1904,en,5,16042,f,Text,t,t,2,0b15f23751f41ebaf61440b6cf45e91e6ac5ce4bcc70cef085185cdc7678f27e,2026-11-15 00:00:00+00
+161,Sense and Sensibility,"Austen, Jane",1,1775,1817,en,11,37222,f,Text,t,t,1,5ef5f645b7a27ff940c051f7409de5ee2f7c8f40215f14db1fa9a6a7e9a13bbb,2026-11-01 00:00:00+00
+164,Twenty Thousand Leagues under the Sea,"Verne, Jules",1,1828,1905,en,5,15583,f,Text,t,t,2,330844ce355e913ffaaf02eb39096c1bba9f7b31744c4eeee0a6a41e8980be7e,2026-11-15 00:00:00+00
+173,The Insidious Dr. Fu Manchu,"Rohmer, Sax",1,1883,1959,en,3,16717,f,Text,t,t,2,e1695b7b0e745f4a67661cda2ffcfa6d4fe8cabd3e1acb0df2678889f3077094,2026-11-15 00:00:00+00
+174,The Picture of Dorian Gray,"Wilde, Oscar",1,1854,1900,en,8,52851,f,Text,t,t,1,d1e67da8bcd411343743e050e90559d21131968aa2e7a0d35d87929490fa325b,2026-11-01 00:00:00+00
+175,The Phantom of the Opera,"Leroux, Gaston",1,1868,1927,en,7,23966,f,Text,t,t,2,f5ae81c8a5901039fb47dd60780adc144456efd5d95bea435aba719875bacdcb,2026-11-15 00:00:00+00
+204,The innocence of Father Brown,"Chesterton, G. K. (Gilbert Keith)",1,1874,1936,en,5,25386,f,Text,t,t,1,3afeb4f32f4ad684db9c92838672fa0ce7ab766fa9020813f9c972ea36515c99,2026-11-01 00:00:00+00
+205,"Walden, and On The Duty Of Civil Disobedience","Thoreau, Henry David",1,1817,1862,en,8,33667,f,Text,t,t,1,d91705af93541b9201ad300ddd93e6f679e52fdbc86dc6309b22444bf7a5b8da,2026-11-01 00:00:00+00
+209,The Turn of the Screw,"James, Henry",1,1843,1916,en,5,29238,f,Text,t,t,1,2f571194277b3a7b60857b3bd7037f67691ebe6dadd5c680b30fd133d38edfb1,2026-11-01 00:00:00+00
+215,The call of the wild,"London, Jack",1,1876,1916,en,8,19679,f,Text,t,t,2,9ef867a5a48f3db799d305e48b930c14bd87d2e1b583dbd166bf3174c221fe65,2026-11-15 00:00:00+00
+219,Heart of Darkness,"Conrad, Joseph",1,1857,1924,en,6,23064,f,Text,t,t,2,c8470cd1d791f8a4192029f7ba8f3ec774359a761ac779a36438bbbf4046b196,2026-11-15 00:00:00+00
+221,The Return of Sherlock Holmes,"Doyle, Arthur Conan",1,1859,1930,en,3,18026,f,Text,t,t,2,1964d118371f25fb65c439d5caa7966046b8531bcb2c1e1039da371cd6f00a99,2026-11-15 00:00:00+00
+223,The wisdom of Father Brown,"Chesterton, G. K. (Gilbert Keith)",1,1874,1936,en,5,22630,f,Text,t,t,2,3dee05a102ee556979a60d1235144ebee2177da632763a542f46258148deb35d,2026-11-15 00:00:00+00
+224,A pair of blue eyes,"Hardy, Thomas",1,1840,1928,en,5,16042,f,Text,t,t,2,2c60378ed1b3e26827621084d2edc0d9b5c434ed096b82a0032e23e6df5bb23a,2026-11-15 00:00:00+00
+236,The Jungle Book,"Kipling, Rudyard",1,1865,1936,en,9,18135,f,Text,t,t,2,7eac3aba27b0184891a2163329f12fc4459f6d721e05f125ddfd4ceeaae8b6b2,2026-11-15 00:00:00+00
+244,A Study in Scarlet,"Doyle, Arthur Conan",1,1859,1930,en,4,37075,f,Text,t,t,1,dbe958bd5245acf120792227ef12ed8e3d0481f11473aff4e8b8b4ea2f099b73,2026-11-01 00:00:00+00
+245,Life on the Mississippi,"Twain, Mark",1,1835,1910,en,5,20773,f,Text,t,t,2,131cd43c9152d405869d4c22af54ba9008c0c06c87a416699d3e6e348c9f57ce,2026-11-15 00:00:00+00
+345,Dracula,"Stoker, Bram",1,1847,1912,en,7,78131,f,Text,t,t,1,ea4216484e866f97c87904cee42d91991c11825442df1fc7d2675609362c414e,2026-11-01 00:00:00+00
+389,The Great God Pan,"Machen, Arthur",1,1863,1947,en,2,18963,f,Text,t,t,2,271d0f0466a9b98a1ddf62569fbe2a65b2ebf15593728fb3d0a4c62e16852cdc,2026-11-15 00:00:00+00
+393,The Blue Lagoon: A Romance,"Stacpoole, H. De Vere (Henry De Vere)",1,1863,1951,en,7,20924,f,Text,t,t,2,aa4118dfe1a274ac536b00105b4954902389ae422613c4e392f23c9f95d5c2cc,2026-11-15 00:00:00+00
+394,Cranford,"Gaskell, Elizabeth Cleghorn",1,1810,1865,en,6,44534,f,Text,t,t,1,885afc2bfc4fc2bea0b68b020c5645636beaa6134b581b060e5dd8f5d7e10414,2026-11-01 00:00:00+00
+408,The Souls of Black Folk,"Du Bois, W. E. B. (William Edward Burghardt)",1,1868,1963,en,1,29969,f,Text,t,t,1,22300fe7b30659726ab63a42732402a5e993cf1028e8a7f043fe74c126cbd3b6,2026-11-01 00:00:00+00
+468,Manon Lescaut,"Prévost, abbé",1,1697,1763,en,3,19649,f,Text,t,t,2,dc1d6f15ce2392e8ad45064a3b0c95908f5bc55ffe67aebaba8e780d2637d390,2026-11-15 00:00:00+00
+514,Little Women,"Alcott, Louisa May",1,1832,1888,en,9,23413,f,Text,t,t,2,e287d7526ab543d4e3a03f13cb5ff947ffba52a5b897f1d7e7760542d272cb36,2026-11-15 00:00:00+00
+521,The Life and Adventures of Robinson Crusoe,"Defoe, Daniel",1,,1731,en,6,16116,f,Text,t,t,2,95b266d4fabd8404756eade643257560b7b7974aee19eac2e2060124a79ed295,2026-11-15 00:00:00+00
+537,Tales of Terror and Mystery,"Doyle, Arthur Conan",1,1859,1930,en,2,17449,f,Text,t,t,2,53c1b7886f8d34628d02431181afbacdc7b1c295375990114fcf24c8477e3eb7,2026-11-15 00:00:00+00
+558,The Thirty-Nine Steps,"Buchan, John",1,1875,1940,en,4,19646,f,Text,t,t,2,4cb748edba51454fc4191c05978b1aabdc4e218808dc37830e6d3d964236cdb0,2026-11-15 00:00:00+00
+560,Mr. Standfast,"Buchan, John",1,1875,1940,en,5,17676,f,Text,t,t,2,0de44a23162915ad7c6e52ce9a7dadb00aecacfee8d8cc2a44d39a51df524701,2026-11-15 00:00:00+00
+564,The Mystery of Edwin Drood,"Dickens, Charles",1,1812,1870,en,8,22977,f,Text,t,t,2,b33553fc8d325c1e538bd6393a79d77b98f7e4f67743ef98c202e541d4127893,2026-11-15 00:00:00+00
+583,The Woman in White,"Collins, Wilkie",1,1824,1889,en,10,21915,f,Text,t,t,2,9030d37e0afe7a71c832a3a63827cc377a0ece97e076f1693a15c2fc5240f2ff,2026-11-15 00:00:00+00
+589,Catriona,"Stevenson, Robert Louis",1,1850,1894,en,2,19765,f,Text,t,t,2,a461266c029638efac1ef2f1e0af479ee9cf565dfc195e79c9f17af50430c35c,2026-11-15 00:00:00+00
+600,Notes from the Underground,"Dostoyevsky, Fyodor",1,1821,1881,en,3,15510,f,Text,t,t,2,271baf74f4875c2b3eb97f6bf8c593f8c7342adeba7b54ac40b715c91f584e09,2026-11-15 00:00:00+00
+601,The Monk: A Romance,"Lewis, M. G. (Matthew Gregory)",1,1775,1818,en,4,22918,f,Text,t,t,2,41a03aab6346021258653286a333890514e3ebcaf6dbe2ed75bb65452bd35c8e,2026-11-15 00:00:00+00
+730,Oliver Twist,"Dickens, Charles",1,1812,1870,en,6,21249,f,Text,t,t,2,5460d3f141cd9dd55da676844ccb7075e2080081be44279f11e20c9fd4dc9369,2026-11-15 00:00:00+00
+766,David Copperfield,"Dickens, Charles",1,1812,1870,en,8,16140,f,Text,t,t,2,94de346aa5563c6d1d659ad130e911a6f6d4433795b7f9c6d458666a9aef6e02,2026-11-15 00:00:00+00
+768,Wuthering Heights,"Brontë, Emily",1,1818,1848,en,10,35636,f,Text,t,t,1,a7438ff8c373da8a90c5ab2709db8c8d9f2aafe011bc7e56d5576b1ab1a5c0b3,2026-11-01 00:00:00+00
+829,Gulliver's Travels into Several Remote Nations of the World,"Swift, Jonathan",1,1667,1745,en,5,18824,f,Text,t,t,2,6fe1c4645451b1c18791e09e3ff4f9844e214c6f0f3711a9179f049baa4e1105,2026-11-15 00:00:00+00
+831,Four Arthurian Romances,"Chrétien, de Troyes, active 12th century",1,,,en,4,22103,f,Text,t,t,2,53e633e3103dbd11fd4258da0613c61ef39e0f69fc9f3c6ca8f50303399b1df3,2026-11-15 00:00:00+00
+834,The Memoirs of Sherlock Holmes,"Doyle, Arthur Conan",1,1859,1930,en,3,23182,f,Text,t,t,2,611d5cc7f51991ce751fa4133d4160e1c37b4652b1ee37a6ca06c857c9ec1f56,2026-11-15 00:00:00+00
+844,The Importance of Being Earnest: A Trivial Comedy for Serious People,"Wilde, Oscar",1,1854,1900,en,4,31888,f,Text,t,t,1,783b4ec381898e5c749e477567c1ff0376c08efba52a3ecd709f818485c54e9e,2026-11-01 00:00:00+00
+851,Narrative of the Captivity and Restoration of Mrs. Mary Rowlandson,"Rowlandson, Mary White",1,,1711,en,5,22032,f,Text,t,t,2,48f314c289051c8f48ba6986653a24df2ae667861b2b2a9667f4b4c55f163d7f,2026-11-15 00:00:00+00
+863,The Mysterious Affair at Styles,"Christie, Agatha",1,1890,1976,en,4,24963,f,Text,t,t,1,19a21b0841ccdc0dbeedd81b56ac9534075dff508f6c17e4f31f13a70dd2a4e8,2026-11-01 00:00:00+00
+921,De Profundis,"Wilde, Oscar",1,1854,1900,en,4,16878,f,Text,t,t,2,667bbf6484321eadcb3c88564f754f5d10fede8d72b07d33e8daa6d18f916e5e,2026-11-15 00:00:00+00
+974,The Secret Agent: A Simple Tale,"Conrad, Joseph",1,1857,1924,en,5,18317,f,Text,t,t,2,f6692db9beed4f2dbe4da31791c1503302062fe9d1fc42269c682aceadd2802d,2026-11-15 00:00:00+00
+996,Don Quixote,"Cervantes Saavedra, Miguel de",1,1547,1616,en,4,20435,f,Text,t,t,2,1835c3e764368165b4112055c878b909212c3da9a42c1287fa16db2e99598fa1,2026-11-15 00:00:00+00
+1023,Bleak House,"Dickens, Charles",1,1812,1870,en,8,16093,f,Text,t,t,2,54573c5e7caaafac6ccc40e37630a1eedfaf122e53bebb3bd33bd4eaba3887c1,2026-11-15 00:00:00+00
+1063,The Cask of Amontillado,"Poe, Edgar Allan",1,1809,1849,en,2,23906,f,Text,t,t,2,bffa208745192fd6a5e4800140043a8b827e81be48360954a273714ab69abc4d,2026-11-15 00:00:00+00
+1080,"A Modest Proposal: For preventing the children of poor people in Ireland, from being a burden on their parents or country, and for making them beneficial to the publick","Swift, Jonathan",1,1667,1745,en,3,37350,f,Text,t,t,1,2ae7d1762ccac5a75bd241413e448fcd5f8aa971b562231e06530f317f6488fd,2026-11-01 00:00:00+00
+1112,Romeo and Juliet,"Shakespeare, William",1,1564,1616,en,6,15084,f,Text,t,t,2,93911d1bb07de6da6900d3fc99822fa8f6f1af7e861027f0b82a3de7fa969cb1,2026-11-15 00:00:00+00
+1155,The Secret Adversary,"Christie, Agatha",1,1890,1976,en,7,20657,f,Text,t,t,2,afba92cf074ecd5e3323bd4859d032546e2748e4e0b65b5b761c262b94c5ad22,2026-11-15 00:00:00+00
+1184,The Count of Monte Cristo,"Dumas, Alexandre",2,1802,1870,en,7,53145,f,Text,t,t,1,27ed2520174ee753b5e7fc27e5e398f913c1f70917986c39bef6dc24cc7fd673,2026-11-01 00:00:00+00
+1212,Love and Freindship [sic],"Austen, Jane",1,1775,1817,en,3,15438,f,Text,t,t,2,f49f0216fa0f446c29a4195d62994048566e249a2e7ae6e73597b2ebdcf70c20,2026-11-15 00:00:00+00
+1228,"On the Origin of Species By Means of Natural Selection: Or, the Preservation of Favoured Races in the Struggle for Life","Darwin, Charles",1,1809,1882,en,2,21755,f,Text,t,t,2,8b1eeda106c42c2d4579e8d1c1e2014079039884f9b77c7d434ecc5c9cb44047,2026-11-15 00:00:00+00
+1232,The Prince,"Machiavelli, Niccolò",1,1469,1527,en,3,45102,f,Text,t,t,1,7e8d36cf39ef40169f5dc6b154afe7395f49fa47ffaecc30513c9d8644db8080,2026-11-01 00:00:00+00
+1251,Le Morte d'Arthur: Volume 1,"Malory, Thomas, Sir",1,,1471,en,2,15978,f,Text,t,t,2,bd59de55c94ad6ab374636d7d8e7b34dc437f67376ff7522fb5d569bc3b6c9a4,2026-11-15 00:00:00+00
+1259,Twenty years after,"Dumas, Alexandre",2,1802,1870,en,1,46606,f,Text,t,t,1,5fc1aa9be2ba681f562235359865a4612cf80ddc502e531fa669e61fac213a84,2026-11-01 00:00:00+00
+1260,Jane Eyre: An Autobiography,"Brontë, Charlotte",1,1816,1855,en,11,57519,f,Text,t,t,1,f5d4c7ad775c10cf8ba54e782b2f6da6fc4b1c260618775400989c93241650a3,2026-11-01 00:00:00+00
+1342,Pride and Prejudice,"Austen, Jane",1,1775,1817,en,7,209430,f,Text,t,t,2,f5b878419271a26b090ad85d5327c58e7fbfb1e0aa44ed86f0e35f2a41c54f51,2026-11-15 00:00:00+00
+1399,Anna Karenina,"Tolstoy, Leo, graf",1,1828,1910,en,5,18887,f,Text,t,t,2,9663ab43206e9ec3bfe14b1597e4945b2e913a5a6f461f1e568e5da356c1edef,2026-11-15 00:00:00+00
+1400,Great Expectations,"Dickens, Charles",1,1812,1870,en,8,38268,f,Text,t,t,1,2bab5169bd1aef0fddae1ec60d4289ae11d9e99622a29aef11cf98339ed171af,2026-11-01 00:00:00+00
+1497,The Republic,Plato,1,-428,-348,en,4,26842,f,Text,t,t,1,fe157404f067b49fd0cdf0523501c318d65999ae765fdfe9d657f40e45568366,2026-11-01 00:00:00+00
+1510,Love's Labour's Lost,"Shakespeare, William",1,1564,1616,en,4,14099,f,Text,t,t,2,dc87a59e6e4044f40c943d66c4b207ba57ee2beda461af71ada980cbca37a64c,2026-11-15 00:00:00+00
+1513,Romeo and Juliet,"Shakespeare, William",1,1564,1616,en,7,81893,f,Text,t,t,1,b8dd34cdcf84050d62ca1ae1f044169fef5b56dd4da3d10e94344f82aabc09e8,2026-11-01 00:00:00+00
+1514,A Midsummer Night's Dream,"Shakespeare, William",1,1564,1616,en,4,16224,f,Text,t,t,2,48af640dfefa1a248006336a33dacf148014f5094365e9162d0a89c94e359abf,2026-11-15 00:00:00+00
+1523,As You Like It,"Shakespeare, William",1,1564,1616,en,4,14624,f,Text,t,t,2,583bc4de55c5eef96f08bf5bb2f308c92d58664e209b1d5138ecb89a6c5e9e98,2026-11-15 00:00:00+00
+1600,Symposium,Plato,1,-428,-348,en,4,14912,f,Text,t,t,2,1e33e2c6dff36f555c97a9c9f14776a8cba9b4ace3a01ae86cef4f12746726ff,2026-11-15 00:00:00+00
+1656,Apology,Plato,1,-428,-348,en,3,17317,f,Text,t,t,2,6a9a35e8e625734618e8036da6710b9a1af7a3b17ef1a6feb8c61ea13561dfe0,2026-11-15 00:00:00+00
+1661,The Adventures of Sherlock Holmes,"Doyle, Arthur Conan",1,1859,1930,en,3,96353,f,Text,t,t,1,03c0a6ad86c555e00020add49daee35cfb85927055601955662f0cc6b8042fa1,2026-11-01 00:00:00+00
+1685,The Mystery of the Yellow Room,"Leroux, Gaston",1,1868,1927,en,3,15288,f,Text,t,t,2,a405a275f4b0e046e85397d2f8f9fddcbd619b912940eb0134f8a65d5068acc8,2026-11-15 00:00:00+00
+1695,The Man Who Was Thursday: A Nightmare,"Chesterton, G. K. (Gilbert Keith)",1,1874,1936,en,6,26053,f,Text,t,t,1,8c15121360dbd05d6da9b7118987cc28ac10741aa933b13678697aaf229b37a5,2026-11-01 00:00:00+00
+1727,The Odyssey: Rendered into English prose for the use of those who cannot read the original,Homer,1,-750,-650,en,3,46518,f,Text,t,t,1,119b81b1a2445fa0439342936c3ffb438d06d46e7200bcc1e2177eb884a92a2c,2026-11-01 00:00:00+00
+1934,Songs of Innocence and of Experience,"Blake, William",1,1757,1827,en,2,15465,f,Text,t,t,2,16ef1c0c0f7722130bc435bb3953546e9b6b61fdc91c41aed5216fa88c9b5c51,2026-11-15 00:00:00+00
+1952,The Yellow Wallpaper,"Gilman, Charlotte Perkins",1,1860,1935,en,5,46806,f,Text,t,t,1,5011028a06bbd22019f238f461d77d94a0d0abb8755fcd0d41948eed538e31d1,2026-11-01 00:00:00+00
+1998,Thus Spake Zarathustra: A Book for All and None,"Nietzsche, Friedrich Wilhelm",1,1844,1900,en,2,28518,f,Text,t,t,1,00e23b40cc83c14fc7177489cd9042bfd63de8dd2164951d2b16f621d1924e11,2026-11-01 00:00:00+00
+2000,Don Quijote,"Cervantes Saavedra, Miguel de",1,1547,1616,es,4,23030,f,Text,t,t,2,8ce18a8b2dcecda3684bd2fb1b0ea9fbd790db06bf08dd9b628e9974bcbc201a,2026-11-15 00:00:00+00
+2002,Sonnets from the Portuguese,"Browning, Elizabeth Barrett",1,1806,1861,en,2,15622,f,Text,t,t,2,0280b355b9b6c706138ad946c8a1e8a45381a6bb8ce8e90103c00878fdd679e7,2026-11-15 00:00:00+00
+2038,The Lock and Key Library: Classic Mystery and Detective Stories: Modern English,,0,,,en,3,14535,f,Text,t,t,2,d97208661d2b32d055a1a328f051a1b812507b4ca456da1792acfa223dc15d8a,2026-11-15 00:00:00+00
+2097,The Sign of the Four,"Doyle, Arthur Conan",1,1859,1930,en,3,21668,f,Text,t,t,2,21ba39cda6a68fdb048be96763e38da450e4c17eac4b87962a5aae5802469561,2026-11-15 00:00:00+00
+2147,The Works of Edgar Allan Poe — Volume 1,"Poe, Edgar Allan",1,1809,1849,en,4,24243,f,Text,t,t,2,eb86dfcdfaac28389f2e7d46cb20f353dbbbe42f901136a1ee1cf0105a7e1278,2026-11-15 00:00:00+00
+2148,The Works of Edgar Allan Poe — Volume 2,"Poe, Edgar Allan",1,1809,1849,en,4,30902,f,Text,t,t,1,eeb135134a597b25434a3b6be7146fcb70b2d140a7c6723c5c46f02a768cdff9,2026-11-01 00:00:00+00
+2160,The Expedition of Humphry Clinker,"Smollett, T. (Tobias)",1,1721,1771,en,3,43773,f,Text,t,t,1,6fd2bcb02dcebaf5a178a71f6c3d40dd7b61de138529dc23611cd240456386b4,2026-11-01 00:00:00+00
+2199,The Iliad,Homer,1,-750,-650,en,4,14063,f,Text,t,t,2,241a88b8dfa0f124b3f0fe8c00fd88c4be42b37a6c63a1fa590b35049417297f,2026-11-15 00:00:00+00
+2350,His last bow : $b Some later reminiscences of Sherlock Holmes,"Doyle, Arthur Conan",1,1859,1930,en,3,15605,f,Text,t,t,2,4c5864bcba757edd9958846607b9dae5bc4366244134de12f3a89741e7d3dd76,2026-11-15 00:00:00+00
+2465,Carmen,"Mérimée, Prosper",1,1803,1870,en,2,27559,f,Text,t,t,1,3e02f535b78c2a08dfa440cdecbdf6ba3a8b811d288787666f4b5e6f8b88413a,2026-11-01 00:00:00+00
+2527,The Sorrows of Young Werther,"Goethe, Johann Wolfgang von",1,1749,1832,en,3,17894,f,Text,t,t,2,bd9d0fdb1dd2abd0f8dd52ed7a113a4ff930de91f85f91c8c90c4d4349794909,2026-11-15 00:00:00+00
+2542,A Doll's House : a play,"Ibsen, Henrik",1,1828,1906,en,4,32656,f,Text,t,t,1,141ba353da33c981587f0d1e7a99e1c8145c01c363458cb0c0b18a176f1eb77e,2026-11-01 00:00:00+00
+2554,Crime and Punishment,"Dostoyevsky, Fyodor",1,1821,1881,en,5,62172,f,Text,t,t,1,1ee05224a5c49b3e93b11cf215cd2d53e53e6724dc385a97a2a7eb04d5011647,2026-11-01 00:00:00+00
+2591,Grimms' Fairy Tales,"Grimm, Jacob",2,1785,1863,en,1,37383,f,Text,t,t,1,8fde719b8f0ba929613ddd40ca94a3ced7a9185dda06c8444bde790db200708d,2026-11-01 00:00:00+00
+2600,War and Peace,"Tolstoy, Leo, graf",1,1828,1910,en,5,48773,f,Text,t,t,1,72549fc7d3c8e5bd881d52ea4b4f38b9203d5b16506688e333d51ef90ea6d52a,2026-11-01 00:00:00+00
+2638,The Idiot,"Dostoyevsky, Fyodor",1,1821,1881,en,2,15540,f,Text,t,t,2,e434f3eb8cfeff8bf3e287aab7c3f60d5085b5ca83cdf9292d4bd9c32ae50bc2,2026-11-15 00:00:00+00
+2641,A Room with a View,"Forster, E. M. (Edward Morgan)",1,1879,1970,en,5,52959,f,Text,t,t,1,ab4ed9c3b666b4f28a0d1d45e8384f051099aebcc647f7085556adac50824ccc,2026-11-01 00:00:00+00
+2680,Meditations,"Marcus Aurelius, Emperor of Rome",1,121,180,en,3,53383,f,Text,t,t,1,c70f16f9f6fa558b778c22302e3c84fcad42d97d11a36073735c67252bad6710,2026-11-01 00:00:00+00
+2701,"Moby Dick; Or, The Whale","Melville, Herman",1,1819,1891,en,9,173569,f,Text,t,t,2,df533737911ce59e8d52ec4948ca8f1bfb11ec12cafb0a87bd00a26e8a2833cb,2026-11-15 00:00:00+00
+2814,Dubliners,"Joyce, James",1,1882,1941,en,2,22153,f,Text,t,t,2,5a6e174c62a1a19bf66cc8df889eeb413974041ec2b6793e1fe33a608039a0e7,2026-11-15 00:00:00+00
+2848,Antiquities of the Jews,"Josephus, Flavius",1,37,,en,1,16387,f,Text,t,t,2,77348a7bdfa3685e6e4cdfe30db467b79dac739372294d2a952cd794b9a1b503,2026-11-15 00:00:00+00
+2852,The Hound of the Baskervilles,"Doyle, Arthur Conan",1,1859,1930,en,6,25500,f,Text,t,t,1,c2e7e6779021cf821844b86a3d665472e5986b5aa3c259c30102a766b004530f,2026-11-01 00:00:00+00
+3207,Leviathan,"Hobbes, Thomas",1,1588,1679,en,2,42218,f,Text,t,t,1,4e7555b3b1bc35ac8689b2507f3254f5616582f08f99a51b9625c6eb628b1a58,2026-11-01 00:00:00+00
+3296,The Confessions of St. Augustine,"Augustine, of Hippo, Saint",1,354,430,en,4,35174,f,Text,t,t,1,db29e25d65711fbf1dc64b73c2741ada5a5eb7f73dc8f45b90faa04679c17da7,2026-11-01 00:00:00+00
+3300,An Inquiry into the Nature and Causes of the Wealth of Nations,"Smith, Adam",1,1723,1790,en,1,27367,f,Text,t,t,1,03e8c308545ca086ab453c89f1d044396d8146f10c76b0d784cee823246f0b6d,2026-11-01 00:00:00+00
+3600,Essays of Michel de Montaigne — Complete,"Montaigne, Michel de",1,1533,1592,en,1,18922,f,Text,t,t,2,9e48681594a9a65ebf49e89bfd0ad4671f57812dd0cd673cba4ce2e823c86735,2026-11-15 00:00:00+00
+3800,Ethics,"Spinoza, Benedictus de",1,1632,1677,en,1,14382,f,Text,t,t,2,a7be863acc0669d34be9b93b336be44c09f5a2f87cd1875da06a80bb539ff278,2026-11-15 00:00:00+00
+4085,The Adventures of Roderick Random,"Smollett, T. (Tobias)",1,1721,1771,en,8,37646,f,Text,t,t,1,bc54024e692007f5a1725d2f7d973188b1404496d8c5fdef25831d087a5d9a80,2026-11-01 00:00:00+00
+4280,The Critique of Pure Reason,"Kant, Immanuel",1,1724,1804,en,4,18165,f,Text,t,t,2,00a161d328dc97d9df7c0388237b6e717a222968c2d9cc60e998d43bc4432e59,2026-11-15 00:00:00+00
+4300,Ulysses,"Joyce, James",1,1882,1941,en,10,37607,f,Text,t,t,1,925d9665812e47d232d5e059688ff8f063b2cb8165433611291be72e4e271463,2026-11-01 00:00:00+00
+4363,Beyond Good and Evil,"Nietzsche, Friedrich Wilhelm",1,1844,1900,en,2,30201,f,Text,t,t,1,59a271314ca62929d958c2ea19718e420dc24eccd4e81ded9902ead860ace5f9,2026-11-01 00:00:00+00
+4507,As a man thinketh,"Allen, James",1,1864,1912,en,2,15509,f,Text,t,t,2,201de31782d594c2a2bd3877fddaae651aa2bc42beb76e4d1521aed7f41c4260,2026-11-15 00:00:00+00
+5197,My Life — Volume 1,"Wagner, Richard",1,1813,1883,en,2,37306,f,Text,t,t,1,1e819a4a10ce95ec3c06668508eb984c704c188b61343140f51c6d3aeaebc869,2026-11-01 00:00:00+00
+5200,Metamorphosis,"Kafka, Franz",1,1883,1924,en,2,53906,t,Text,t,t,1,95c8231b50e5d39f4139d7ecf36e9f255b7129eec9ceb3c8b4116c2718bcebd6,2026-11-01 00:00:00+00
+5827,The Problems of Philosophy,"Russell, Bertrand",1,1872,1970,en,3,16682,f,Text,t,t,2,9a768623b524b53ef727bab444b734e9e5cb2f0e6500ad498b45f1ce3ad7f348,2026-11-15 00:00:00+00
+6130,The Iliad,Homer,1,-750,-650,en,4,16648,f,Text,t,t,2,ce1f3fe93d3ecc810b892647e4c97028909df62099e3e1f23ba4bf88cd50e4ba,2026-11-15 00:00:00+00
+6593,"History of Tom Jones, a Foundling","Fielding, Henry",1,1707,1754,en,6,39679,f,Text,t,t,1,0d54426ce17bd8c44555bfe849f842c3998c6b3b619e5f4524d738ca4b7afc63,2026-11-01 00:00:00+00
+6761,The Adventures of Ferdinand Count Fathom — Complete,"Smollett, T. (Tobias)",1,1721,1771,en,2,38602,f,Text,t,t,1,8dc96986588f2011b652a82894295406ab4c2cdb27a8b7cf270246739476befe,2026-11-01 00:00:00+00
+7142,The History of the Peloponnesian War,Thucydides,1,-460,-395,en,1,14393,f,Text,t,t,2,c5a65a1b58b023749553d2db02a6702fa27564607f61cb5ee7d286d334b23188,2026-11-15 00:00:00+00
+7256,The Gift of the Magi,"Henry, O.",1,1862,1910,en,3,15211,f,Text,t,t,2,93355d62145d84984ab8ce9baf1d109f971c53bc6ffaf793bb51341a9bc3e94b,2026-11-15 00:00:00+00
+7370,Second Treatise of Government,"Locke, John",1,1632,1704,en,3,32127,f,Text,t,t,1,e88aef9fc1a6fa52b77b061588ba50a2e3d157d98bba10803e685bfdd3fbd41d,2026-11-01 00:00:00+00
+8438,The Nicomachean ethics of Aristotle,Aristotle,1,-384,-322,en,1,18203,f,Text,t,t,2,6176fd8ec3aaff69fa1ec941700bf8dfb7b77bf4f7f595c05f62831076854d4c,2026-11-15 00:00:00+00
+8492,The King in Yellow,"Chambers, Robert W. (Robert William)",1,1865,1933,en,3,33392,f,Text,t,t,1,a2b3e8b015e50fb39537ba6e27fa9c4a9444ffad6d7ffaa1116c7db01b9a0503,2026-11-01 00:00:00+00
+8800,The divine comedy,Dante Alighieri,1,1265,1321,en,2,23074,f,Text,t,t,2,9342975aab0151473dfddc0375e9cb465c58b3e0b5c3777f30e96dabc2e8ec02,2026-11-15 00:00:00+00
+10007,Carmilla,"Le Fanu, Joseph Sheridan",1,1814,1873,en,2,23320,f,Text,t,t,2,4ddc668be4e9c2225ec7c9610e9c5f4345a1fd9e9a3af37f8a5ec1a051b9052e,2026-11-15 00:00:00+00
+12342,The Nuttall encyclopædia : $b being a concise and comprehensive dictionary of general knowledge,"Nuttall, P. Austin",1,1792,1869,en,1,22242,f,Text,t,t,2,26603c2fe526376318afd325f43d2a2b200a07db6e8d9cf2e9f211fbacd592b4,2026-11-15 00:00:00+00
+14838,The Tale of Peter Rabbit,"Potter, Beatrix",1,1866,1943,en,1,16096,f,Text,t,t,2,375ee30355a94fb81b9bf4b9b27df1382cfa2cf76613899aea2f63d5a8e1d0c1,2026-11-15 00:00:00+00
+15399,"The Interesting Narrative of the Life of Olaudah Equiano, Or Gustavus Vassa, The African: Written By Himself","Equiano, Olaudah",1,1745,1797,en,3,19185,f,Text,t,t,2,3a06ef8438a22b23be7200ea3e32afde2a6c2532789f5da85ab52ed4e674528c,2026-11-15 00:00:00+00
+16328,Beowulf: An Anglo-Saxon Epic Poem,,0,,,en,3,37188,f,Text,t,t,1,fac9092a70f4c3d91a897480fd17f797352b100a1e7bdda761323b9e9c60096d,2026-11-01 00:00:00+00
+16389,The Enchanted April,"Von Arnim, Elizabeth",1,1866,1941,en,5,42814,f,Text,t,t,1,073d69a21a564a9dab686390f9242377ce913f6bc56cf03a83afa206b553b3c2,2026-11-01 00:00:00+00
+16643,Essays by Ralph Waldo Emerson,"Emerson, Ralph Waldo",1,1803,1882,en,1,14048,f,Text,t,t,2,84d3c0ddc813041404181860b987f198a221bf9bda172864e35fab32b38e8ee1,2026-11-15 00:00:00+00
+19942,Candide,Voltaire,1,1694,1778,en,2,15605,f,Text,t,t,2,db2ce52ae5a3674a6a85ab875e13b3811f238cda306146672c9a79f002308513,2026-11-15 00:00:00+00
+20203,Autobiography of Benjamin Franklin,"Franklin, Benjamin",1,1706,1790,en,2,26238,f,Text,t,t,1,c9f5ded2d7ef5b7fefaa5a61946a77672bccea1c1045038468a03e010c9f97ca,2026-11-01 00:00:00+00
+20968,"Three Hundred Tang Poems, Volume 1",Various,1,,,zh,1,15386,f,Sound,f,t,2,d51860331ed8da7f2402171268252d04d91982a08429bb79ba4ebf1470f311c8,2026-11-15 00:00:00+00
+22367,Die Verwandlung,"Kafka, Franz",1,1883,1924,de,2,15564,f,Text,t,t,2,384193c69a1e0d46dbac00cd0945a266d388e61b81f7c2512a5712b5ec8d031e,2026-11-15 00:00:00+00
+23962,西遊記,"Wu, Cheng'en",1,,,zh,4,17788,f,Text,t,t,2,fbd6829663b350c89d76e8583842ad41f6e86e76109e1486ea8e7c2ea6756afe,2026-11-15 00:00:00+00
+24264,紅樓夢,"Cao, Xueqin",1,1715,1763,zh,2,17130,f,Text,t,t,2,f12131347b5b66027e98c9f1a4c57ed0a3ef3616d05fb2ecc5c3e98e3657d763,2026-11-15 00:00:00+00
+25344,The Scarlet Letter,"Hawthorne, Nathaniel",1,1804,1864,en,11,40057,f,Text,t,t,1,5664e12b54bc3669a19ed3761e597de056ae7b30037587f550caa3eb10815fd9,2026-11-01 00:00:00+00
+26184,Simple Sabotage Field Manual,United States. Office of Strategic Services,1,,,en,1,19952,f,Text,t,t,2,42df57c3ae1e7555f8f863fe544fc876639bddf19c66c39aa615914a01452057,2026-11-15 00:00:00+00
+26225,Fifteen Thousand Useful Phrases,"Kleiser, Grenville",1,1868,1953,en,1,15704,f,Sound,f,t,2,4b6e490bdb85587520d4ad7b9b1dcd0c3e56ee5c5b6dbc3c31af601a19a0dec7,2026-11-15 00:00:00+00
+26296,"Les mille et une nuits, tome premier",,0,,,fr,2,17661,f,Sound,f,t,2,9a8c87863cdcdb54733485f3fd866016e47c6d961c0676b2c81fbf00610d09ea,2026-11-15 00:00:00+00
+26471,Spoon River Anthology,"Masters, Edgar Lee",1,1868,1950,en,1,22449,f,Sound,f,t,2,f9a08b7c461e51e6a4119c4c79b9cd037e45acb47a656a9ebdacfcd33780cfd1,2026-11-15 00:00:00+00
+27509,The 2006 CIA World Factbook,United States. Central Intelligence Agency,1,,,en,4,17852,f,Text,t,t,2,defb25e346613a2516e4b7a928a9cac490ee7566440d4cc8b1d6badf612d63ff,2026-11-15 00:00:00+00
+27827,"The Kama Sutra of Vatsyayana: Translated From the Sanscrit in Seven Parts With Preface, Introduction and Concluding Remarks",Vatsyayana,1,,,en,2,24613,f,Text,t,t,1,0dbe780803bb771a3f293672182870ddc3ee01bd8908b5e2dbf2ab1675d7e5ef,2026-11-01 00:00:00+00
+28054,The Brothers Karamazov,"Dostoyevsky, Fyodor",1,1821,1881,en,4,33928,f,Text,t,t,1,c22391aea9aa63c0ae4d5f92d84fc0f81c6a58ecb6b68197b8305ddc9588cfc6,2026-11-01 00:00:00+00
+30254,The Romance of Lust: A classic Victorian erotic novel,Anonymous,1,,,en,6,18228,f,Text,t,t,2,d1c50942bc5275eb37781588d9e2fd7706f1e15f5d87d71cf11277635cd6c8b7,2026-11-15 00:00:00+00
+33283,Calculus Made Easy: Being a very-simplest introduction to those beautiful methods which are generally called by the terrifying names of the Differential Calculus and the Integral Calculus,"Thompson, Silvanus P. (Silvanus Phillips)",1,1851,1916,en,1,25575,f,Text,t,t,1,fdd6eb284b96e0574119c6a0bbb8ffbfe2e62ad27191b9860e3bd30f2110b99f,2026-11-01 00:00:00+00
+34901,On Liberty,"Mill, John Stuart",1,1806,1873,en,1,30813,f,Text,t,t,1,7b8c593d126e3bbb36bd8b7152d86d840bad2f935b24b0e4feeaa9af3796937f,2026-11-01 00:00:00+00
+36034,"White nights, and other stories","Dostoyevsky, Fyodor",1,1821,1881,en,2,26093,f,Text,t,t,1,293a39da6ed843a8672a843034ac14908e2607a2af4df3e9d798d4398a94da48,2026-11-01 00:00:00+00
+37106,"Little Women; Or, Meg, Jo, Beth, and Amy","Alcott, Louisa May",1,1832,1888,en,9,51164,f,Text,t,t,1,c4961058b604460e234a248c073f48302b70efa64e26fe32d4592113526c3138,2026-11-01 00:00:00+00
+37134,The Elements of Style,"Strunk, William",1,1869,1946,en,3,16436,f,Text,t,t,2,3f2160150ed8e435f42d9d8c8db28dc4346a0b16c43e4944f0861acc344a0442,2026-11-15 00:00:00+00
+37683,Chambers's Twentieth Century Dictionary (part 1 of 4: A-D),,0,,,en,1,94005,f,Text,t,t,1,884a21c29e672dc792c718df81dd68a5edd22046533b78b2afe8e100e1b8221b,2026-11-01 00:00:00+00
+40521,"An Etymological Dictionary of the Scottish Language: in which the words are explained in their different senses, authorized by the names of the writers by whom they are used, or the titles of the works in which they occur, and deduced from their originals","Jamieson, John",1,1759,1838,en,1,21250,f,Text,t,t,2,757e415268f607f821697c3565d974d61dbd02275e5992a3497f3376ccf42e8d,2026-11-15 00:00:00+00
+41445,"Frankenstein; or, The modern Prometheus","Shelley, Mary Wollstonecraft",1,1797,1851,en,7,24320,f,Text,t,t,2,0ac7347e382354bd8a5792017656d6e38a3e73bde1eaa6a8d09aaa64c1145ebd,2026-11-15 00:00:00+00
+42324,"Frankenstein; or, The modern Prometheus","Shelley, Mary Wollstonecraft",1,1797,1851,en,7,19221,f,Text,t,t,2,13240e5bab9ed7f1ce3c74f51edffd0e3b22da7f95d284a43fb5c07725b57367,2026-11-15 00:00:00+00
+44526,"Report on the Radiolaria Collected by H.M.S. Challenger During the Years 1873-1876, Second Part: Subclass Osculosa; Index: Report on the Scientific Results of the Voyage of H.M.S. Challenger During the Years 1873-76, Vol. XVIII","Haeckel, Ernst",1,1834,1919,en,1,14811,f,Text,t,t,2,9a45d6e485130fcf7c0088c61a327f03f7407fe93b5c1b306a0aa927ca1ff2f5,2026-11-15 00:00:00+00
+45109,The Enchiridion,Epictetus,1,55,135,en,2,18291,f,Text,t,t,2,687f909d36d04611e945936c4262be6a4c584e7d1f4cb1dbab76af0c7018cdf2,2026-11-15 00:00:00+00
+47715,The Works of William Shakespeare [Cambridge Edition] [Vol. 7 of 9],"Shakespeare, William",1,1564,1616,en,1,20469,f,Text,t,t,2,2d40a41ab3593460fc79f491c8401d72d84d23b98bf25b9cd998fda9c2ad8314,2026-11-15 00:00:00+00
+48155,"History of Ancient Pottery: Greek, Etruscan, and Roman.  Volume 2 (of 2)","Walters, H. B. (Henry Beauchamp)",2,1867,1944,en,5,17955,f,Text,t,t,2,33bed43035178873e140fefac5067b85f0a1830d13335a359e2b38fcedc51cef,2026-11-15 00:00:00+00
+49008,The Works of William Shakespeare [Cambridge Edition] [Vol. 8 of 9],"Shakespeare, William",1,1564,1616,en,1,40595,f,Text,t,t,1,7dfb99e75896cf67405c1d4b6074c84e750113e71b4a71c55086bc65d5c10f65,2026-11-01 00:00:00+00
+49297,The Works of William Shakespeare [Cambridge Edition] [Vol. 5 of 9],"Shakespeare, William",1,1564,1616,en,1,67762,f,Text,t,t,1,03e4530ae036105966e415bdd4688907a588829210bcfbc70ec9feaeb623715e,2026-11-01 00:00:00+00
+52319,"The Genealogy of Morals: The Complete Works, Volume Thirteen, edited by Dr. Oscar Levy.","Nietzsche, Friedrich Wilhelm",1,1844,1900,en,1,13960,f,Text,t,t,2,9bc603b1feaa448b9304514aa685bfdb9ad922267ed21e5da2ce604b614622ae,2026-11-15 00:00:00+00
+57342,The Lives and Opinions of Eminent Philosophers,Diogenes Laertius,1,,,en,2,23266,f,Text,t,t,2,e5989ff9b41ca62ea584f4d08d867e540dfdbe4d389c5882a4dbc1531e174345,2026-11-15 00:00:00+00
+57641,One Woman: Being the Second Part of a Romance of Sussex,"Ollivant, Alfred",1,1874,1927,en,1,21373,f,Text,t,t,2,ca1dfe759b53e078193bcf36e485b75c915e1722a1fb8ae7e796f287792753c9,2026-11-15 00:00:00+00
+57669,The problem of Cell 13,"Futrelle, Jacques",1,1875,1912,en,4,28419,f,Text,t,t,1,ea7494a7eddd6845ca94fdd93e609b2954f82ec74bddfe904085c9f98bc44c55,2026-11-01 00:00:00+00
+57763,Daughters of Nijo: A Romance of Japan,"Watanna, Onoto",1,1875,1954,en,1,18522,f,Text,t,t,2,ee8028b10f3f2214e8190470c0176539ded6461ac33fdd30a48581b5c7c6f05e,2026-11-15 00:00:00+00
+58585,The Prophet,"Gibran, Kahlil",1,1883,1931,en,2,16019,f,Text,t,t,2,5625f092fa666d171516f76eb6a3ae530aa76aaf248e5f50bad00968aa3a7e25,2026-11-15 00:00:00+00
+58820,Whose Body? A Lord Peter Wimsey Novel,"Sayers, Dorothy L. (Dorothy Leigh)",1,1893,1957,en,4,27392,f,Text,t,t,1,b734f4330c44c4d154eae1d2b3de302c1b1edae50e62785146d3a9b2194884d0,2026-11-01 00:00:00+00
+58866,The Murder on the Links,"Christie, Agatha",1,1890,1976,en,3,29614,f,Text,t,t,1,e6c9d017c37d88255373ac4af73d6b78bb6df1de4a0acce0608505455c5a365c,2026-11-01 00:00:00+00
+59828,"The String of Pearls; Or, The Barber of Fleet Street. A Domestic Romance.","Prest, Thomas Peckett",2,1810,1859,en,15,40572,f,Text,t,t,1,005de2d58d0604b37e4f5c1721e9370656c4ecef4517325980796f34d511fada,2026-11-01 00:00:00+00
+59892,"Changeling, and Other Stories","Byrne, Donn",1,1889,1928,en,2,26601,f,Text,t,t,1,51b31c89a63d0467399f9bcd4011e75cc3d776c11f69db52304f71a36a1371ab,2026-11-01 00:00:00+00
+60316,The Bakhtyār Nāma: A Persian Romance,,0,,,en,1,19644,f,Text,t,t,2,6e3833ccbddcca6e2c80e67049a7b38cafcd9bbfc19336d035abfd5cf722e3c8,2026-11-15 00:00:00+00
+60979,Reminiscences of a Stock Operator,"Lefevre, Edwin",1,1871,1943,en,3,19342,f,Text,t,t,2,cc68064e8551fbddf89aeea3e6f4cac214d36678fbe7de98458436f72f7ef328,2026-11-15 00:00:00+00
+61168,The Man in the Brown Suit,"Christie, Agatha",1,1890,1976,en,5,29124,f,Text,t,t,1,826fa88d2eeaee54d06074a013ac31c80367226d4a2cd1844fb810af9fa1166b,2026-11-01 00:00:00+00
+61262,Poirot Investigates,"Christie, Agatha",1,1890,1976,en,4,29928,f,Text,t,t,1,f9ed198b78a592075e73d5ef2bcd1d6682c9f9f266102e217d451986b1c2947b,2026-11-01 00:00:00+00
+61851,El crimen y el castigo,"Dostoyevsky, Fyodor",1,1821,1881,es,5,29958,f,Text,t,t,1,1902edc636c4b892a8a489c319738e5fc14aadcd32d10932e8b204641beba05b,2026-11-01 00:00:00+00
+61985,Harrods for Everything,Harrods Ltd.,1,,,en,2,16518,f,Text,t,t,2,e57972a672fee67b89caf1c59f1db7a392de07ea1e28a6b45ad0dd2837f65f02,2026-11-15 00:00:00+00
+62215,Le Fantôme de l'Opéra,"Leroux, Gaston",1,1868,1927,fr,7,38259,f,Text,t,t,1,ecfec4979a5bc69f3685ae7a0e7bd6caa033e2863983d26694a6bf002844766c,2026-11-01 00:00:00+00
+62383,"A Biblia Sagrada, Contendo o Velho e o Novo Testamento",,0,,,pt,1,47118,f,Text,t,t,1,543d30dd7dc7ebf1d795fe6b9953719f3e0b91ba32730ff78b694344494ea753,2026-11-01 00:00:00+00
+63469,Washington Confidential,"Lait, Jack",2,1882,1954,en,2,26580,f,Text,t,t,1,be472ffe64041e15601a4b067c1106df1346c35d3805eadddb93e0a6c578ef04,2026-11-01 00:00:00+00
+64317,The Great Gatsby,"Fitzgerald, F. Scott (Francis Scott)",1,1896,1940,en,5,50662,f,Text,t,t,1,3aa9132e7d7aaee368db724c7f20d4a8ec84b2faaaabffad20273856e6cebd41,2026-11-01 00:00:00+00
+65238,The Secret of Chimneys,"Christie, Agatha",1,1890,1976,en,3,50307,f,Text,t,t,1,de34dc12b932971149b6a26e05b7b61fe842068a17d634b1b7f38c83695bf04c,2026-11-01 00:00:00+00
+66446,The Plymouth Express Affair,"Christie, Agatha",1,1890,1976,en,4,22264,f,Text,t,t,2,d51059472c48b1f19d34ddbbad0896a4c2e0a1170bbc39dba079756f9f6cf8f8,2026-11-15 00:00:00+00
+66452,Die Liebe: Novelle,"Kaltneker, Hans",1,1895,1919,de,1,14525,f,Text,t,t,2,82ac337b1cb244ab12a311f8633593b38f328dc70e815522b8d1d5f56dc9dd98,2026-11-15 00:00:00+00
+67098,Winnie-the-Pooh,"Milne, A. A. (Alan Alexander)",1,1882,1956,en,7,16254,f,Text,t,t,2,5b48893432b92be1333aa3825292e52767a48737d7d32f61adc247db09808c1c,2026-11-15 00:00:00+00
+67160,The Hunter's Lodge Case,"Christie, Agatha",1,1890,1976,en,5,22239,f,Text,t,t,2,72cfd388768476c0f85da5bb4e519698badb198bb714b2064d19bd06668e86c4,2026-11-15 00:00:00+00
+67173,The Missing Will,"Christie, Agatha",1,1890,1976,en,6,22611,f,Text,t,t,2,7473213edd68162087ab547e5a746ea13b013d7c56165c2ca103c40f8e0a3101,2026-11-15 00:00:00+00
+67979,The Blue Castle: a novel,"Montgomery, L. M. (Lucy Maud)",1,1874,1942,en,7,62659,f,Text,t,t,1,3d06efc1aace5b8152250e092378759dae3d7dab4d857ae7c56661291e12e957,2026-11-01 00:00:00+00
+68283,The call of Cthulhu,"Lovecraft, H. P. (Howard Phillips)",1,1890,1937,en,2,29992,f,Text,t,t,1,c36581f33859e1eb8bdd8509fbd0e7c6e804aed0ebbde462a9ad47983543e204,2026-11-01 00:00:00+00
+68957,"Weird Tales, Volume 1, Number 1, March 1923: The unique magazine",Various,1,,,en,5,22015,f,Text,t,t,2,92460c895dd7d2cfcf253826843e9cde9ce9c85cca3c17a1248998ca81eb7226,2026-11-15 00:00:00+00
+69087,The murder of Roger Ackroyd,"Christie, Agatha",1,1890,1976,en,5,30771,f,Text,t,t,1,a7326e7d19ee7c8f4f251b40b108a93488406f0ff40cf56f0da4b979ea403f6b,2026-11-01 00:00:00+00
+69566,The Egyptian Book of the dead,,0,,,en,2,17879,f,Text,t,t,2,8f13153a83cc4e34ba4377de8abe8a7d1e16ff3ccd8c731174e95e0a79bce62f,2026-11-15 00:00:00+00
+69608,"Weird Tales, Volume 1, Number 4, June, 1923: The unique magazine",Various,1,,,en,5,20880,f,Text,t,t,2,e848e285a8c4f4e3d9d7b81fb836185bc058fbe88763480bfa37904fb81b2b63,2026-11-15 00:00:00+00
+69700,The case-book of Sherlock Holmes,"Doyle, Arthur Conan",1,1859,1930,en,3,23043,f,Text,t,t,2,615da2099dd4300dcff473740c260227e811218347d82f39b3de5a45029ca0de,2026-11-15 00:00:00+00
+70008,Unnatural death,"Sayers, Dorothy L. (Dorothy Leigh)",1,1893,1957,en,3,20705,f,Text,t,t,2,164d9581bb71666a769109a75b65c8328c8bcbb0f2fdc453a8484fc6fd621e54,2026-11-15 00:00:00+00
+70114,The Big Four,"Christie, Agatha",1,1890,1976,en,6,22119,f,Text,t,t,2,4d6378d72cbb8027bb21b75975d7400c6c55de24df0f2331248990badb784798,2026-11-15 00:00:00+00
+70175,The secret of Father Brown,"Chesterton, G. K. (Gilbert Keith)",1,1874,1936,en,5,23842,f,Text,t,t,2,3f6ad0e4e7226b35910c753f7bb79b0a12927104a78d5342d00684173670e52b,2026-11-15 00:00:00+00
+70652,At the mountains of madness,"Lovecraft, H. P. (Howard Phillips)",1,1890,1937,en,6,23727,f,Text,t,t,2,c227e53825517d5d8d3b579ada55945ecfd78a47d4d8fdefcf65e743f4262652,2026-11-15 00:00:00+00
+70854,The Countess of Pembroke's Arcadia,"Sidney, Philip",1,1554,1586,en,1,22540,f,Text,t,t,2,2d78b6538dfbdc02e45ed6e9fec82a8abfde98b7776999f46da9d2fde94c5bc3,2026-11-15 00:00:00+00
+71046,"Modern English biography, volume 2 (of 6), I-Q","Boase, Frederic",1,1843,1916,en,1,21651,f,Text,t,t,2,3e5fd1b0513ae3bbcdfea6b2b364347b0bd83d654c0da2174a277a00342b9eb1,2026-11-15 00:00:00+00
+72679,"The lesser Key of Solomon, Goetia, the book of evil spirits : $b contains two hundred diagrams and seals for invocation and convocation of spirits, necromancy, witchcraft and black art",,0,,,en,2,19420,f,Text,t,t,2,6497ff2d5b41664a6adaddc272fba87c0d092e32189c6b5ae9447405bf3f6093,2026-11-15 00:00:00+00
+72824,The mystery of the Blue Train,"Christie, Agatha",1,1890,1976,en,7,19853,f,Text,t,t,2,859b4e77f29bf179ef53fe48345372830e130e3f8d9daf1c674fd69307ab62db,2026-11-15 00:00:00+00
+75201,A farewell to arms,"Hemingway, Ernest",1,1899,1961,en,9,21165,f,Text,t,t,2,40ac5ab56010021e1f9f94b58ad83275245fe0f546bf233a089b85e2ec7c1b3f,2026-11-15 00:00:00+00
+75288,The Seven Dials mystery,"Christie, Agatha",1,1890,1976,en,3,18908,f,Text,t,t,2,ffd70fb06f67854d0caf8d03dd2631a848cac1a9c47d4ff4e789296a2aa07f60,2026-11-15 00:00:00+00
+76178,I am a woman,"Bannon, Ann",1,1932,,en,3,17737,f,Text,t,t,2,1bfe785b0b7837afcdd60fdbba1399c3588ccd98ee81cc9c5d6dfa5a31709206,2026-11-15 00:00:00+00
+76639,"Eloisa : $b or, A series of original letters","Rousseau, Jean-Jacques",1,1712,1778,en,6,19446,f,Text,t,t,2,fe464214ae867c5698da8436f6c258691bbf2d561cac497452b8c5a9e67d2667,2026-11-15 00:00:00+00
+76668,Trial by water,"Wright, Sewell Peaslee",1,1897,1970,en,4,14398,f,Text,t,t,2,96d30cac32f939d1d74c7ddfe91580c87d763dd3ce37e4fd1c191d6b5deb21a2,2026-11-15 00:00:00+00
+78004,"An historical account of all the voyages round the world, performed by English navigators, vol. 2 of 4 : $b Including those lately undertaken by order of His present Majesty. The whole faithfully extracted from the journals of the voyagers",,0,,,en,1,24517,f,Text,t,t,1,b1887362a6ad56cc0a1705f0a6a554fb18bbd22f07cf4dccebf6afaac8182d20,2026-11-01 00:00:00+00
+78005,The Green Dolphin,"Bassett, Sara Ware",1,1872,1968,en,6,24555,f,Text,t,t,1,76f8c7d70fa06e9cd83958ecbc0671abd8fad45d2da646653042e40a7c134cc3,2026-11-01 00:00:00+00
+78007,Vanhaa viinaa uudessa leilissä : $b Pakinoita,"Valkonen, Tatu",1,1885,1945,fi,1,24363,f,Text,t,t,2,506c4437efc86e70a1baf6cec4fd508cf0826bcb300b5e5384837350f30205a0,2026-11-15 00:00:00+00
+78008,"""Hauska tutustua!"" : $b Viisunikkarin elämyksiä Lännen kultamaassa","Pekkarinen, Tatu",1,1892,1951,fi,1,24089,f,Text,t,t,2,387e7bf0d8552af4fe3ea3fca151a639592866e4da314ae5efa4107adf69abb8,2026-11-15 00:00:00+00
+78009,A guide to the history of physical education,"Leonard, Fred Eugene",1,1866,1922,en,2,25383,f,Text,t,t,1,3bb1687e51b12bbc857290cce05b29fd13728c602136b32370b51f56f951bc6e,2026-11-01 00:00:00+00
+78010,The unknown seven : $b A detective story,"Landon, Herman",1,1882,1960,en,4,24458,f,Text,t,t,1,f3603772b8484f87457f858f5ff634747a0de331fbf6b41992d5d209ea986505,2026-11-01 00:00:00+00
+78011,Three sevens : $b A detective story,"Sheehan, Perley Poore",1,1875,1943,en,4,24815,f,Text,t,t,1,eb0172da3b941fd5ec89cb41605b832f164f738a28fb6f227680811799d8366a,2026-11-01 00:00:00+00
+78012,Success,"Silberrad, Una L.",1,1872,1955,en,3,24493,f,Text,t,t,1,9aaf012f9fd0ea7dfc02aee56f74de4424534f03aac8b29f36a7891f7b3ae37b,2026-11-01 00:00:00+00
+78013,"Arrian on coursing : $b the Cynegeticus of the younger Xenophon, translated from the Greek, with classical and practical annotations, and a brief sketch of the life and writings of the author. To which is added an appendix, containing some account of the Canes Venatici of classical antiquity",Arrian,1,85,175,en,2,24899,f,Text,t,t,1,e40e72d8fac7787993b8d2ff4fded7a34f786fb0f6036d00ec1ae7b866e7021c,2026-11-01 00:00:00+00
+78014,"Khartoum, and the Blue and White Niles, Vol. 1 (of 2)","Melly, George",1,1830,1894,en,3,24348,f,Text,t,t,2,a79e5fe278c52b29a09365c35996664c8cc13dc0f7acf1d7b66ff60db63386c4,2026-11-15 00:00:00+00
+78015,"Khartoum, and the Blue and White Niles, Vol. 2 (of 2)","Melly, George",1,1830,1894,en,3,24480,f,Text,t,t,1,5aa2bd1ddafa035f19a0dbdf5b72ca50e739370df8648c816a17fcce52590df4,2026-11-01 00:00:00+00
+78016,Herman Melville,"Mumford, Lewis",1,1895,1990,en,2,25410,f,Text,t,t,1,f546e74704958b1b9a5f6b6756369014b4ea76bc7fa0e1bf1b1073637d8f911d,2026-11-01 00:00:00+00
+78017,The Swiss family Robinson,"Wyss, Johann David",1,1743,1818,en,3,25237,f,Text,t,t,1,3ece711618438e213c4da87f39a89a314a110ed99ff63ce0131aa732ce61f392,2026-11-01 00:00:00+00
+78018,Karavaani ja muita juttuja,"Haanpää, Pentti",1,1905,1955,fi,2,24316,f,Text,t,t,2,8a4d0a953b9785feaed0eeb2c8c2e42ab155ba11ae4ec2d379a0f1a89a0c5343,2026-11-15 00:00:00+00
+78019,"An historical account of all the voyages round the world, performed by English navigators, vol. 3 of 4 : $b Including those lately undertaken by order of His present Majesty. The whole faithfully extracted from the journals of the voyagers",,0,,,en,1,24510,f,Text,t,t,1,398c73116ff5c1d22d3096bb3142788694099cc9ab38b5fc47ed54e2bf71c942,2026-11-01 00:00:00+00
+78020,"The cruise of the Nona : $b The story of a cruise from Holyhead to the Wash, with reflections and judgments on life and letters, men and manners","Belloc, Hilaire",1,1870,1953,en,2,24750,f,Text,t,t,1,634af25e12ad93c03bc3ed53c2f2b7ca4037cada50df34080629f9effc6f47ee,2026-11-01 00:00:00+00
+78021,L'imposture,"Bernanos, Georges",1,1888,1948,fr,3,24441,f,Text,t,t,1,93f6abd7a1000916b9cd93403a9b309dca4a808ae084ada79d07d0b3c319a65e,2026-11-01 00:00:00+00
+78022,Præraphaelite diaries and letters,"Rossetti, Dante Gabriel",3,1828,1882,en,5,24920,f,Text,t,t,1,5d7be4d138194c1d2474e3cd309c94dc13ab7d20a24710e1e85492736e7c437a,2026-11-01 00:00:00+00
+78023,Ash-Wednesday,"Eliot, T. S. (Thomas Stearns)",1,1888,1965,en,1,24304,f,Text,t,t,2,34c068abc7fbdf20cf78f32ab1b06908852c92603b6a65e83e5125725a9e785b,2026-11-15 00:00:00+00
+78024,The woman of Andros,"Wilder, Thornton",1,1897,1975,en,5,24470,f,Text,t,t,1,1999265b6634589a978915428bf4cd2e8301583c0d9fa4102a81a23759087cca,2026-11-01 00:00:00+00
+78025,Main currents in American thought : $b An interpretation of American literature from the beginnings to 1920,"Parrington, Vernon Louis",1,1871,1929,en,6,25000,f,Text,t,t,1,def0356a3a69cc2df10aac222d2c978f94356765d82805aaa0fba9d131df9d51,2026-11-01 00:00:00+00
+78026,"Skizzen einer Fußreise durch Oesterreich, Steiermark, Kärnthen, Salzburg, Berchtesgaden, Tirol und Baiern nach Wien, : $b nebst einer romantisch pittoresken Darstellung mehrerer Ritterburgen und ihrer Volkssagen, Gebirgsgegenden und Eisglätscher auf dieser Wanderung, unternommen im Jahre 1825 von Joseph Kyselak. (2/2)","Kyselak, Josef",1,1799,1831,de,2,24829,f,Text,t,t,1,cbdb3e348d68b012685f4a82cf8c1f910058d142585cdef04141e51410d2b5d9,2026-11-01 00:00:00+00
+78027,Les enchantements de la forêt,"Theuriet, André",1,1833,1907,fr,1,47001,f,Text,t,t,1,2c3189e255af47829a1b0cc25dc28c14f8f6860d7165c17ea66c0246337b467c,2026-11-01 00:00:00+00
+78028,The loot of the Lazy A,"Tuttle, W. C. (Wilbur C.)",1,1883,1969,en,3,24606,f,Text,t,t,1,80a5889a76a00872f59f6c76b04fe1289a4addbf0b8495984253eaf43d4a529e,2026-11-01 00:00:00+00
+78029,The dangerous game,"Le Queux, William",1,1864,1927,en,3,24835,f,Text,t,t,1,c215b74d38af5f10b041b0714a800f986521ca68cd8061c02f382d324557207a,2026-11-01 00:00:00+00
+78030,Kloster Himmelpforte : $b Geschichtliches Drama in 4 Akten,"Falke, Robert",1,1864,1948,de,2,24114,f,Text,t,t,2,05f9477fab7accf9ee6422fb295a5eda6ff7b8aeb04934eac8a62cef6b6a1bc7,2026-11-15 00:00:00+00
+78031,"How they loved him, Vol. 1 (of 3) : $b A novel","Marryat, Florence",1,1833,1899,en,1,24398,f,Text,t,t,2,6446d2f0d9851139b6c8ebef64bed042af1d55c8b8a062b0a11bea4a30b96269,2026-11-15 00:00:00+00
+78032,"Twelve years in the army : $b or, The incidents of a soldier's life","Gollan, John G.",1,,,en,1,24501,f,Text,t,t,1,504a36f215360500c595c5162ffd951aa33fe8df0e1631b19a787af49f5d92d7,2026-11-01 00:00:00+00
+78033,"The silent Baltic : $b or, Detained near Kiel","Knox, Marcus",1,,,en,1,37335,f,Text,t,t,1,018595327c04be6740a3113a216ad6ca62f2e05ba7185be72675a2e0f4863dd5,2026-11-01 00:00:00+00
+78035,The Old Lady flies,"Whitfield, Raoul",1,1896,1945,en,4,23824,f,Text,t,t,2,ca49e82803a25431272a9881ddb7aaf0ed1a0344093188dc3ab4bf87f4364ed3,2026-11-15 00:00:00+00
+78036,Quand le rideau s'est baissé,"Mille, Pierre",1,1864,1941,fr,2,24253,f,Text,t,t,2,462b6f1ac58e4599f80ef3ab4a088c8658f096f1a6cfc7a1bc0479491d66affd,2026-11-15 00:00:00+00
+78037,Les trente-six vues de la Tour Eiffel,,0,,,fr,2,24133,f,Text,t,t,2,447736153868a22fb1c920cebddc159ea1de6ad7e8008098507cd5373faa2aa0,2026-11-15 00:00:00+00
+78039,Boston : $b a novel,"Sinclair, Upton",1,1878,1968,en,5,24810,f,Text,t,t,1,e52c5cfceb7e053a89be3272e618f1de160a14f1ea5545ff882456db9e2060da,2026-11-01 00:00:00+00
+78040,Kate Mulhall : $b A romance of the Oregon Trail,"Meeker, Ezra",1,1830,1928,en,3,24597,f,Text,t,t,1,a957b63e9f9a5bdae6cabca904a3881fd46e02dd33886863c528c757bcbb52a7,2026-11-01 00:00:00+00
+78041,En pays lointain,"London, Jack",1,1876,1916,fr,4,24825,f,Text,t,t,1,1755f05506d2cef4e736be416a0a31c36014ffb1ad3c16400b84e40cfcc667da,2026-11-01 00:00:00+00
+78042,Ihmisvihaaja : $b Viisinäytöksinen huvinäytelmä,Molière,1,1622,1673,fi,3,24311,f,Text,t,t,2,487dd5f2f1bb86cb8f1247f6e98fb96a5820042e1eabc291f3d864bfb57d8081,2026-11-15 00:00:00+00
+78043,Bushy : $b a romance founded on fact,"Alden, Cynthia May Westover",1,1862,1931,en,5,24426,f,Text,t,t,2,550579b059db2f0060fe99e86b992f7cdd2de82d6b2268c53d4760ec163511d0,2026-11-15 00:00:00+00
+78044,"Claribel : $b or, Rest at last","Guernsey, Lucy Ellen",1,1826,1899,en,6,24739,f,Text,t,t,1,727abcae57df8ab7bcc2a38c900a9edf210ccceefe19e45353f5cf71ee584eda,2026-11-01 00:00:00+00
+78045,The happiness of Hazelbrook,"O'Brien, Charlotte Grace",1,1845,1909,en,3,24214,f,Text,t,t,2,59f1e7dc108c32018abc48cdafc899b69d49fa1f87637c5bdcabcfa220e499ef,2026-11-15 00:00:00+00
+78046,Joan and Co.,"Bartlett, Frederick Orin",1,1876,1945,en,8,24630,f,Text,t,t,1,240c263ae92ef41c4c9c04a3b9fe76047328a9006727f61fff290f7e4850416d,2026-11-01 00:00:00+00
+78047,The dogaressas of Venice (the wives of the doges),"Staley, Edgcumbe",1,1845,1903,en,2,24851,f,Text,t,t,1,fbe2820ccf804cd49fc4ad0e66d219852fd7e4e085ac9a746228ac3fd34773f7,2026-11-01 00:00:00+00
+78048,Sandhills sketches,"Haynes, Williams",1,1886,1970,en,1,24412,f,Text,t,t,2,99cdef017eda150ac56bb774f97fe690e898570d057db9cbfbf0bf716b33e245,2026-11-15 00:00:00+00
+78049,Sointula : $b Kolminäytöksinen näytelmä,"Järnefelt, Arvid",1,1861,1932,fi,1,24342,f,Text,t,t,2,71e72d53814bb8e7c9d47347cc70f64adc532a8625b095c1e32b45b46b022119,2026-11-15 00:00:00+00
+78051,Borrowed feathers,"Lamb, Ruth",1,1829,1916,en,4,24310,f,Text,t,t,2,3964c452154dd1d5bd01e85c3780abff501452b0ff20e9f2c165e08e1dad3512,2026-11-15 00:00:00+00
+78052,Andanzas y visiones españolas,"Unamuno, Miguel de",1,1864,1936,es,1,24924,f,Text,t,t,1,29d57fc155f3c3fd1875682ac802ddb0ce6832573b1b3a79a70dab9b4d93dc12,2026-11-01 00:00:00+00
+78053,Field Artillery Training. 1914,Great Britain. War Office,1,,,en,1,24808,f,Text,t,t,1,4cfb39ba77853fb761042592fbd11db050cd08b0a0483657a13c8e71f26c9ab0,2026-11-01 00:00:00+00
+78054,"Mallonga biografio de Henry Fawcett la blinda ĉefpoŝtestro de Anglujo : $b Por ĉiuj infanoj, ĉie","Holt, Winifred",1,1870,1945,eo,1,23979,f,Text,t,t,2,c86c781e5c7deab903a3fe1020b878cd46955d5a8fc3d04f44b766ce4f9f7fdc,2026-11-15 00:00:00+00
+78055,The white rain came,"Merwin, Sam, Jr.",1,1910,1996,en,5,24200,f,Text,t,t,2,ceac2b5479cfcc078e605877c4b8f06834b90f25eff779bfdb4606fcfb039306,2026-11-15 00:00:00+00
+78056,Urwald,"Francé, R. H. (Raoul Heinrich)",1,1874,1943,de,2,24205,f,Text,t,t,2,67bd37c2b54dc51b3a065c297870bab3fe3236e9f112af3d91a626f4836a96e3,2026-11-15 00:00:00+00
+78057,The vidiot,"Melchior, Ib",1,1917,2015,en,5,24144,f,Text,t,t,2,b2791897ed20b4b2497eda40cc7cd8a67bbf2189094a3a1b74cd067812ea62ed,2026-11-15 00:00:00+00
+78058,Lintukoto : $b Muutamia päiväkirjan lehtiä,"Lehtonen, Joel",1,1881,1934,fi,2,24382,f,Text,t,t,2,2195f8e0f7d26ffdaf52bfbd091629e1519c742717febb08fe6359580a354b03,2026-11-15 00:00:00+00
+78059,L'homme tout nu,"Mendès, Catulle",1,1841,1909,fr,1,24207,f,Text,t,t,2,cabb9fae52c5093a79fc94850a4dd9d4a699223b0fb5c96fee4836f3b0805984,2026-11-15 00:00:00+00
+78060,A young man's story,"Doudney, Sarah",1,1843,1926,en,5,24452,f,Text,t,t,1,031af05a68a19838c1032db48f75f3c69f7273fc39a39056183daa8dd2ccd135,2026-11-01 00:00:00+00
+78061,"Household words, No. 26, September 21, 1850 : $b A weekly journal",,0,,,en,1,24174,f,Text,t,t,2,2b2ccd32f9f464527e0e3c1c171ce83a73e6350de91bdf41d982d6d0a22bf44a,2026-11-15 00:00:00+00
+78062,The flower and the leaf,,0,,,en,1,24176,f,Text,t,t,2,4a217bf19347902fd297eda0d348c08cff63620f2c0ca2523a6c9d10b6e9e84e,2026-11-15 00:00:00+00
+78063,Le jeune Européen,"Drieu La Rochelle, Pierre",1,1893,1945,fr,1,24508,f,Text,t,t,1,bc23b23e3c148e80da63fa3dcfab0bfe5a03de490ea74397a68e3a6081f00ef7,2026-11-01 00:00:00+00
+78064,Lucifer : $b roman moderne,"Magre, Maurice",1,1877,1941,fr,1,24659,f,Text,t,t,1,960f143efc092ad7184b5a4ed1e62ea049c1652c9fb137550b4c2c1efa9d9157,2026-11-01 00:00:00+00
+78065,The anatomy of revolution,"Brinton, Crane",1,1898,1968,en,1,25201,f,Text,t,t,1,d2dac44af374acabcdb778cf4550ac8573edf4764bac4a18991dcb25c0c37770,2026-11-01 00:00:00+00
+78066,How to write Little Blue Books,"Smith, Lloyd E. (Lloyd Edwin)",1,1902,1971,en,4,24255,f,Text,t,t,2,a6ea0eb89b30b773dd5d36ec79b9f2bb2ebfc1c1bd09ebf9202349a2a39d0ea8,2026-11-15 00:00:00+00
+78067,"Joe Strong and his wings of steel : $b or, A young acrobat in the clouds","Barnum, Vance",1,,,en,2,24373,f,Text,t,t,2,eacfd0418ee316a05a7766c2ae5e44dce5ce045060d118c9ca05fe9c0ea2afde,2026-11-15 00:00:00+00
+78068,Los miserables - Tomo 2 (de 2),"Hugo, Victor",1,1802,1885,es,5,25344,f,Text,t,t,1,cb3d060769f8926a7b31cd024bf2b0086c3cad805ec76b091c79acc9fa62dc7f,2026-11-01 00:00:00+00
+78069,Deux générations,"Tolstoy, Leo, graf",1,1828,1910,fr,5,24490,f,Text,t,t,1,9c242f002c012d001afc133fb51d516b0f38f7077938a48efc0373756e26f759,2026-11-01 00:00:00+00
+78070,Velisurmaaja : $b Kolmenäytöksinen murhenäytelmä,"Haarla, Lauri",1,1890,1944,fi,2,24195,f,Text,t,t,2,f703b112e04303112dfbf7b3adfbef96086c138f3aafb49ddd3f9d19a56724f8,2026-11-15 00:00:00+00
+78071,Kaksi morsianta : $b Yksinäytöksinen pila,"Hemmo, Kaarlo",1,1858,1940,fi,3,24413,f,Text,t,t,2,de6c918582b93267a4bbe79036a19e32ca49b4c6835c28765a5355171207f74d,2026-11-15 00:00:00+00
+78072,Preview,"Long, Frank Belknap",1,1903,1994,en,3,24189,f,Text,t,t,2,57e66e6facd13df121d1bf9ba6dce720003ae50e5ae97c960326180935ec37d5,2026-11-15 00:00:00+00
+78073,The winner and new...,"Melchior, Ib",1,1917,2015,en,3,24308,f,Text,t,t,2,218c25ba8df1d9c4a7e2acf755529d14c598734a0c98a4b56f28b0cac747d645,2026-11-15 00:00:00+00
+78074,"Chroniques de J. Froissart, tome 09/13 : $b 1377-1380 (Depuis la prise de Bergerac jusqu'à la mort de Charles V)","Froissart, Jean",1,,,fr,6,24510,f,Text,t,t,1,b60f0f6a26faa632ffb92bb065614bc57e1fec99dc1c54d9dc0283bde5ace84a,2026-11-01 00:00:00+00
+78075,The eclipse of Russia,"Dillon, Emile Joseph",1,1855,1933,en,2,24586,f,Text,t,t,1,3a766935f8308bdb91a077ca36b8325034ad08b2054b54890a1dab35b1b0b933,2026-11-01 00:00:00+00
+78076,Robert Frost : $b A study in sensibility and good sense,"Munson, Gorham Bert",1,1896,1969,en,2,24414,f,Text,t,t,2,4aea6dd7b2a2ce62ad3db70550381693dd547a93f0b977fb742fa3298f474bd2,2026-11-15 00:00:00+00
+78077,Cartels : $b challenge to a free world,"Berge, Wendell",1,1903,1955,en,3,24745,f,Text,t,t,1,f6bcbb71ec0c94e7fd8b85e632e1c62824469fbdff2e9c3741aa170aff71d8e7,2026-11-01 00:00:00+00
+78078,The adventures of an ensign,"Williams, Valentine",1,1883,1946,en,2,24633,f,Text,t,t,1,acdc9864faee0fdb6914277976c8f5e9c579db110cefe394c902b865f1bd7e8f,2026-11-01 00:00:00+00
+78079,Allgemeine Physiologie,"Verworn, Max",1,1863,1921,de,1,24849,f,Text,t,t,1,04bbcbbb69b945711161da8b6d2db6764ff0991b6bb50550428292d3b5391349,2026-11-01 00:00:00+00
+78080,Journal de la société de 1789 - Nº II,"Condorcet, Jean-Antoine-Nicolas de Caritat, marquis de",4,1743,1794,fr,1,23859,f,Text,t,t,2,61a62dfabe21302ecfa4ccd170014dc5776c4176416951686f89c723049dc43f,2026-11-15 00:00:00+00
+78081,Huligaani : $b ynnä muita kertoelmia,"Järnefelt, Arvid",1,1861,1932,fi,2,24052,f,Text,t,t,2,aac1acb4361d02eef80770113d5c9a0d6de4bc2b2a6838733eaab82f55011d62,2026-11-15 00:00:00+00
+78082,"The yellow book, an illustrated quarterly. Vol. 3, October, 1894",,0,,,en,3,24397,f,Text,t,t,2,99bef87ce0916891e4ad7d662f812200a8f4277500d7a844cd027eca93c626b8,2026-11-15 00:00:00+00
+78083,Fawn in the wood,Unknown,1,,,en,1,24519,f,Text,t,t,1,e554bb41f8e4ea2cd2036a706ccd7c6ed02a5921d73477595d14bfedc4f177cd,2026-11-01 00:00:00+00
+78084,The mysterious Mr. Quin,"Christie, Agatha",1,1890,1976,en,2,25718,f,Text,t,t,1,3e1747534424aede4bf862af8f147918830506217287b55182db4782b61c24b9,2026-11-01 00:00:00+00
+78085,The Catholic Church and history,"Belloc, Hilaire",1,1870,1953,en,3,24395,f,Text,t,t,2,b3691f206051767431adbb57946e464998a862fdac0e91d43f7b56d312882670,2026-11-15 00:00:00+00
+78086,A municipal feud,"Haycox, Ernest",1,1899,1950,en,3,24005,f,Text,t,t,2,d5e11299e03ec20ad6193753a89b137aad38a2f22436d0ea2cf4cab8394d4c17,2026-11-15 00:00:00+00
+78087,The black pearl,"Lion, Marie",1,1855,1922,en,4,24659,f,Text,t,t,1,bb973948c34ecf063d2cdad2ade6c162a22b4fe9f0b0efabe0af54ed9767bce9,2026-11-01 00:00:00+00
+78088,The hand of God,"Leinster, Murray",1,1896,1975,en,4,24281,f,Text,t,t,2,9eedb4a2d577b049080fa36a0a4d78a49a94adb4fa091904eb1b8fc3f6bc8627,2026-11-15 00:00:00+00
+78090,"Blackwood's Edinburgh magazine, volume 456, no. 10, October 1853",Various,1,,,en,2,24724,f,Text,t,t,1,ecb48cff274081f101b59e04ccd018a6a40b6b54079968c2c95e2db6ee60cf9a,2026-11-01 00:00:00+00
+78091,"Records of Captain Clapperton's last expedition to Africa, Vol. 1 (of 2)","Lander, Richard",1,1804,1834,en,2,24402,f,Text,t,t,2,7f24b1a262f9e61ae18d8bed2df3ac9167a13d0f8f2d913a2f7a387bb59372d4,2026-11-15 00:00:00+00
+78092,"Records of Captain Clapperton's last expedition to Africa, Vol. 2 (of 2)","Lander, Richard",1,1804,1834,en,2,24674,f,Text,t,t,1,df149f853497810f749971109b6729c4f3c8174b6e7e405fc42f8e060740692f,2026-11-01 00:00:00+00
+78093,Kotikuusta kuunnellessa : $b Uusia runoelmia,"Mantere, Niilo",1,1870,1954,fi,1,24045,f,Text,t,t,2,929f91a30ed0b0fd4dc02b5304f02e65b88aa8c3e55390547677dc88499fe7ab,2026-11-15 00:00:00+00
+78094,The haunting hand,"Roberts, Walter Adolphe",1,1886,1962,en,6,24472,f,Text,t,t,1,c20414e97b4ebb566159b3465a01b36a971de318ea26f34cbb60a66988304100,2026-11-01 00:00:00+00
+78095,Great rivers of the world : $b as seen and described by famous writers,,0,,,en,1,24536,f,Text,t,t,1,26eb46b7a672d02737a61dd8ef208abaf5b5755733cb7f16a51e4ad789ee9000,2026-11-01 00:00:00+00
+78096,Hajamuistelmia pakolaiselämästä,"Sirén, Aatto",1,1873,1955,fi,1,24115,f,Text,t,t,2,46bba4c7cb45e195e48a11109717122ae78f885bc67a8cf2f649f3085dccf50f,2026-11-15 00:00:00+00
+78097,Kevättuulahduksia : $b Runokokoelma,"Mantere, Niilo",1,1870,1954,fi,1,24314,f,Text,t,t,2,9593e8c7a35cc824989ebb17c2568176d5af314aacf19b995b790509185f6e58,2026-11-15 00:00:00+00
+78098,L'art d'aimer: ou conseils à un jeune homme qui se destine à l'amour,"Mendès, Catulle",1,1841,1909,fr,1,24109,f,Text,t,t,2,fe11cc8e299c81f9eca3355f2a9e7436568b70eed60496cb7c1f2de9c7453746,2026-11-15 00:00:00+00
+78099,"Household words, No. 2, April 6, 1850 : $b A weekly journal",,0,,,en,1,24280,f,Text,t,t,2,524149ffd84755cdb09baf21e155090728ffecd96529d3bcfed0bfbd7785a320,2026-11-15 00:00:00+00
+78100,Läpi harmaan kiven : $b Kaksinäytöksinen näytelmä,"Lehtinen, J. A.",1,1891,1975,fi,1,24015,f,Text,t,t,2,e43dad907ff06f24e0a4787cb7f83f2468c617279b6d063f5a6a9892beaffcec,2026-11-15 00:00:00+00
+78101,L'homme à l'Hispano : $b roman,"Frondaie, Pierre",1,1884,1948,fr,1,24320,f,Text,t,t,2,97a8fdc9136f1865eb675ff61c4291562787a8bd3d4abfc3d6f2952178e87448,2026-11-15 00:00:00+00
+78102,The wheel of earth,"Sandburg, Helga",1,1918,2014,en,4,25951,f,Text,t,t,1,f11718017f440dc023cb716a1fbe2020fcd8ce5a38999bee49af2904dbeb16b2,2026-11-01 00:00:00+00
+78103,The trouble at Pinelands : $b A detective story,"Poate, Ernest M.",1,1884,1935,en,4,24507,f,Text,t,t,1,cef09a5d2e45b301cc37864a83932a226e1585b5878d55db755cf365620bb809,2026-11-01 00:00:00+00
+78104,"An historical account of all the voyages round the world, performed by English navigators, vol. 4 of 4 : $b Including those lately undertaken by order of His present Majesty. The whole faithfully extracted from the journals of the voyagers",,0,,,en,1,24587,f,Text,t,t,1,a8abfca80827d05847f59663241540593b55a47af3c148be773eec3a06c4a592,2026-11-01 00:00:00+00
+78105,Tales grotesque and curious,"Akutagawa, Ryūnosuke",1,1892,1927,en,2,25025,f,Text,t,t,1,eb9b3b3134c40ea5aa6adcb8a53593cad9ca11116e3915caafc2303b88e0910d,2026-11-01 00:00:00+00
+78106,Things near & far,"Machen, Arthur",1,1863,1947,en,6,24505,f,Text,t,t,1,fef8f039d7cb8486d363c8a561049b6b7f0929081059dee82667c3c62879a428,2026-11-01 00:00:00+00
+78107,Body-build and its inheritance,"Davenport, Charles Benedict",1,1866,1944,en,2,24615,f,Text,t,t,1,9ca522b9a6cea68f6edf37c4a0d2d643ddfc4cbb6ebaf1d6b403685eaeb15342,2026-11-01 00:00:00+00
+78108,The bitter tea of General Yen,"Stone, Grace Zaring",1,1891,1991,en,2,24372,f,Text,t,t,2,9acbea7ccd06105f8c1c9b663b5b452e465ba27d10b3f8caebd894c6d8b3ffe8,2026-11-15 00:00:00+00
+78109,Grateful Peter's new year's gift,"Lamb, Ruth",1,1829,1916,en,6,24399,f,Text,t,t,2,a565f68ca3d6ca314ef14b4245f6fd8cdecf3ef55cdc4536737391ebf1adbb28,2026-11-15 00:00:00+00
+78110,Verses,"Jacob, Violet",1,1863,1946,en,1,24321,f,Text,t,t,2,95562102853aaf4d18e66a49cc9133a038a7505b355ab1ff3de7cb0803adffd4,2026-11-15 00:00:00+00
+78111,"How they loved him, Vol. 2 (of 3) : $b A novel","Marryat, Florence",1,1833,1899,en,1,24519,f,Text,t,t,1,2b84ed1611f09392588a28b7f18ff0b414ad4f88e22d5c31c3bff815b264e3e1,2026-11-01 00:00:00+00
+78112,Astronomy for beginners,"Carrington, Hereward",1,1880,1959,en,1,24489,f,Text,t,t,1,0e50b9b42e5532578d7dcfee079a937aba0fa6fcce444cf819920d032b960a79,2026-11-01 00:00:00+00
+78113,Elämän urpuja,"Vuokoski, Viljami",1,1880,1944,fi,1,23931,f,Text,t,t,2,c9a28c6a5803b82acccc7b7b8d1b7fff5ecf36030a342381ec7c9e317d3e8bd2,2026-11-15 00:00:00+00
+78114,Miniatures of French history,"Belloc, Hilaire",1,1870,1953,en,1,24420,f,Text,t,t,2,530e7b899102b03667c8874042bb8e7f45c3512983415f89ee0a98c08ad56b8e,2026-11-15 00:00:00+00
+78115,The story of Nelson,"Sellar, Edmund Francis",1,1872,1918,en,3,24200,f,Text,t,t,2,3b4fe1c3f279a248f1ceb0a6f605e30c41d1457eac1c74923b61933c7c45a214,2026-11-15 00:00:00+00
+78116,The bar act,"La Mar, Bud",1,,,en,5,24190,f,Text,t,t,2,049b1ca1bed45a03d7b9718ad4f578513563859397d11c3abae887fd1383a0e2,2026-11-15 00:00:00+00
+78117,Democracy—false or true? : $b A prologue and a dream,"Richmond, W. B. (William Blake), Sir",1,1842,1921,en,2,24551,f,Text,t,t,1,ced0b3f6a059f31e13909ea4d1070ee37ea99457e12ea7e18fa30fb3f4621703,2026-11-01 00:00:00+00
+78118,"Barry Locke, half-back","Barbour, Ralph Henry",1,1870,1944,en,2,33952,f,Text,t,t,1,e251193407192dea5362bca68739695fe3cac19cec65ed1eb69fcfd083333699,2026-11-01 00:00:00+00
+78119,Humanism and America : $b Essays on the outlook of modern civilisation,,0,,,en,4,25003,f,Text,t,t,1,f1d0a7cf2309971ae8dd0562bf0689e69068a76935643382e6679acebfdbe8e5,2026-11-01 00:00:00+00
+78120,The marvellous land of Snergs,"Wyke-Smith, E. A. (Edward Augustine)",1,1871,1935,en,2,24859,f,Text,t,t,1,8add7c84a8f27b3b7115bf49dad988bfec7673acd03f3c92b50eda0ee7c00ae8,2026-11-01 00:00:00+00
+78121,"The servant's behaviour book : $b or, Hints on manners and dress for maid servants in small households","Patmore, Emily A. (Emily Augusta)",1,1824,1862,en,1,24421,f,Text,t,t,2,52ad4c0d075f8793b3c235448e77046ed484774a8d56be4943016516b75b0fcf,2026-11-15 00:00:00+00
+78122,"The history of the Norman conquest of England, its causes and its results, Volume 3 (of 6)","Freeman, Edward A. (Edward Augustus)",1,1823,1892,en,4,25028,f,Text,t,t,1,4c8c1a5b34707fc1f56a451987857db33941f59bdf99e095c601ef900b7ced9b,2026-11-01 00:00:00+00
+78123,Un pis al ensanche : $b Comedia en un acte y en prosa,"Feliú y Codina, José",1,1847,1897,ca,3,23965,f,Text,t,t,2,71ce49291b6003567ca6fadeb5aca31a571a9040f4c3b820de655eb13b584509,2026-11-15 00:00:00+00
+78124,"1066 and all that : $b A memorable history of England, comprising all the parts you can remember, including 103 good things, 5 bad kings and 2 genuine dates","Sellar, Walter Carruthers",2,1898,1951,en,2,24874,f,Text,t,t,1,6dd2b1909704715d43209fa80a1863d9f3e8b690827065383f26dff31df1cf08,2026-11-01 00:00:00+00
+78125,Liebe ist ewig : $b Roman,"Polenz, Wilhelm von",1,1861,1903,de,1,24517,f,Text,t,t,1,687f04ee47a26ac890032ee1e769e1154a9160687f4aabbafbd921f3cf3185f0,2026-11-01 00:00:00+00
+78126,The weird of the wanderer : $b Being the papyrus records of some incidents in one of the previous lives of  Mr. Nicholas Crabbe,"Rolfe, Frederick",2,1860,1913,en,2,24530,f,Text,t,t,1,1024c8ab84bf0d67dad483514ee249ba0cfb6e227f6e8ef234e86be138dad5d0,2026-11-01 00:00:00+00
+78127,The golden journey of Mr. Paradyne,"Locke, William John",1,1863,1930,en,4,24359,f,Text,t,t,2,b4c0ebd6a736c2fb5d1a2ae1b913cbd38227ee3a27bfeb8e8fe6ed2067472419,2026-11-15 00:00:00+00
+78228,Two happy years in Ceylon,"Gordon Cumming, C. F. (Constance Frederica)",1,1837,1924,en,1,23949,f,Text,t,t,2,469221c6ebc3c3cf6b9df0704af59a462a1c41b5d5a34be73cfc244a2382a2b4,2026-11-15 00:00:00+00

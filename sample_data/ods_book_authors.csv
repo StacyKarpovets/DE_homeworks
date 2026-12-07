@@ -1,0 +1,347 @@
+book_id,author_order,author_name,birth_year,death_year
+11,0,"Carroll, Lewis",1832,1898
+12,0,"Carroll, Lewis",1832,1898
+16,0,"Barrie, J. M. (James Matthew)",1860,1937
+23,0,"Douglass, Frederick",1818,1895
+35,0,"Wells, H. G. (Herbert George)",1866,1946
+36,0,"Wells, H. G. (Herbert George)",1866,1946
+41,0,"Irving, Washington",1783,1859
+42,0,"Stevenson, Robert Louis",1850,1894
+43,0,"Stevenson, Robert Louis",1850,1894
+45,0,"Montgomery, L. M. (Lucy Maud)",1874,1942
+46,0,"Dickens, Charles",1812,1870
+55,0,"Baum, L. Frank (Lyman Frank)",1856,1919
+72,0,"Burroughs, Edgar Rice",1875,1950
+74,0,"Twain, Mark",1835,1910
+76,0,"Twain, Mark",1835,1910
+79,0,"Schwartau, Winn",1952,
+84,0,"Shelley, Mary Wollstonecraft",1797,1851
+98,0,"Dickens, Charles",1812,1870
+100,0,"Shakespeare, William",1564,1616
+103,0,"Verne, Jules",1828,1905
+105,0,"Austen, Jane",1775,1817
+108,0,"Doyle, Arthur Conan",1859,1930
+113,0,"Burnett, Frances Hodgson",1849,1924
+120,0,"Stevenson, Robert Louis",1850,1894
+132,0,"Sunzi, active 6th century B.C.",,
+135,0,"Hugo, Victor",1802,1885
+145,0,"Eliot, George",1819,1880
+147,0,"Paine, Thomas",1737,1809
+155,0,"Collins, Wilkie",1824,1889
+158,0,"Austen, Jane",1775,1817
+160,0,"Chopin, Kate",1850,1904
+161,0,"Austen, Jane",1775,1817
+164,0,"Verne, Jules",1828,1905
+173,0,"Rohmer, Sax",1883,1959
+174,0,"Wilde, Oscar",1854,1900
+175,0,"Leroux, Gaston",1868,1927
+204,0,"Chesterton, G. K. (Gilbert Keith)",1874,1936
+205,0,"Thoreau, Henry David",1817,1862
+209,0,"James, Henry",1843,1916
+215,0,"London, Jack",1876,1916
+219,0,"Conrad, Joseph",1857,1924
+221,0,"Doyle, Arthur Conan",1859,1930
+223,0,"Chesterton, G. K. (Gilbert Keith)",1874,1936
+224,0,"Hardy, Thomas",1840,1928
+236,0,"Kipling, Rudyard",1865,1936
+244,0,"Doyle, Arthur Conan",1859,1930
+245,0,"Twain, Mark",1835,1910
+345,0,"Stoker, Bram",1847,1912
+389,0,"Machen, Arthur",1863,1947
+393,0,"Stacpoole, H. De Vere (Henry De Vere)",1863,1951
+394,0,"Gaskell, Elizabeth Cleghorn",1810,1865
+408,0,"Du Bois, W. E. B. (William Edward Burghardt)",1868,1963
+468,0,"Prévost, abbé",1697,1763
+514,0,"Alcott, Louisa May",1832,1888
+521,0,"Defoe, Daniel",,1731
+537,0,"Doyle, Arthur Conan",1859,1930
+558,0,"Buchan, John",1875,1940
+560,0,"Buchan, John",1875,1940
+564,0,"Dickens, Charles",1812,1870
+583,0,"Collins, Wilkie",1824,1889
+589,0,"Stevenson, Robert Louis",1850,1894
+600,0,"Dostoyevsky, Fyodor",1821,1881
+601,0,"Lewis, M. G. (Matthew Gregory)",1775,1818
+730,0,"Dickens, Charles",1812,1870
+766,0,"Dickens, Charles",1812,1870
+768,0,"Brontë, Emily",1818,1848
+829,0,"Swift, Jonathan",1667,1745
+831,0,"Chrétien, de Troyes, active 12th century",,
+834,0,"Doyle, Arthur Conan",1859,1930
+844,0,"Wilde, Oscar",1854,1900
+851,0,"Rowlandson, Mary White",,1711
+863,0,"Christie, Agatha",1890,1976
+921,0,"Wilde, Oscar",1854,1900
+974,0,"Conrad, Joseph",1857,1924
+996,0,"Cervantes Saavedra, Miguel de",1547,1616
+1023,0,"Dickens, Charles",1812,1870
+1063,0,"Poe, Edgar Allan",1809,1849
+1080,0,"Swift, Jonathan",1667,1745
+1112,0,"Shakespeare, William",1564,1616
+1155,0,"Christie, Agatha",1890,1976
+1184,0,"Dumas, Alexandre",1802,1870
+1184,1,"Maquet, Auguste",1813,1888
+1212,0,"Austen, Jane",1775,1817
+1228,0,"Darwin, Charles",1809,1882
+1232,0,"Machiavelli, Niccolò",1469,1527
+1251,0,"Malory, Thomas, Sir",,1471
+1259,0,"Dumas, Alexandre",1802,1870
+1259,1,"Maquet, Auguste",1813,1888
+1260,0,"Brontë, Charlotte",1816,1855
+1342,0,"Austen, Jane",1775,1817
+1399,0,"Tolstoy, Leo, graf",1828,1910
+1400,0,"Dickens, Charles",1812,1870
+1497,0,Plato,-428,-348
+1510,0,"Shakespeare, William",1564,1616
+1513,0,"Shakespeare, William",1564,1616
+1514,0,"Shakespeare, William",1564,1616
+1523,0,"Shakespeare, William",1564,1616
+1600,0,Plato,-428,-348
+1656,0,Plato,-428,-348
+1661,0,"Doyle, Arthur Conan",1859,1930
+1685,0,"Leroux, Gaston",1868,1927
+1695,0,"Chesterton, G. K. (Gilbert Keith)",1874,1936
+1727,0,Homer,-750,-650
+1934,0,"Blake, William",1757,1827
+1952,0,"Gilman, Charlotte Perkins",1860,1935
+1998,0,"Nietzsche, Friedrich Wilhelm",1844,1900
+2000,0,"Cervantes Saavedra, Miguel de",1547,1616
+2002,0,"Browning, Elizabeth Barrett",1806,1861
+2097,0,"Doyle, Arthur Conan",1859,1930
+2147,0,"Poe, Edgar Allan",1809,1849
+2148,0,"Poe, Edgar Allan",1809,1849
+2160,0,"Smollett, T. (Tobias)",1721,1771
+2199,0,Homer,-750,-650
+2350,0,"Doyle, Arthur Conan",1859,1930
+2465,0,"Mérimée, Prosper",1803,1870
+2527,0,"Goethe, Johann Wolfgang von",1749,1832
+2542,0,"Ibsen, Henrik",1828,1906
+2554,0,"Dostoyevsky, Fyodor",1821,1881
+2591,0,"Grimm, Jacob",1785,1863
+2591,1,"Grimm, Wilhelm",1786,1859
+2600,0,"Tolstoy, Leo, graf",1828,1910
+2638,0,"Dostoyevsky, Fyodor",1821,1881
+2641,0,"Forster, E. M. (Edward Morgan)",1879,1970
+2680,0,"Marcus Aurelius, Emperor of Rome",121,180
+2701,0,"Melville, Herman",1819,1891
+2814,0,"Joyce, James",1882,1941
+2848,0,"Josephus, Flavius",37,
+2852,0,"Doyle, Arthur Conan",1859,1930
+3207,0,"Hobbes, Thomas",1588,1679
+3296,0,"Augustine, of Hippo, Saint",354,430
+3300,0,"Smith, Adam",1723,1790
+3600,0,"Montaigne, Michel de",1533,1592
+3800,0,"Spinoza, Benedictus de",1632,1677
+4085,0,"Smollett, T. (Tobias)",1721,1771
+4280,0,"Kant, Immanuel",1724,1804
+4300,0,"Joyce, James",1882,1941
+4363,0,"Nietzsche, Friedrich Wilhelm",1844,1900
+4507,0,"Allen, James",1864,1912
+5197,0,"Wagner, Richard",1813,1883
+5200,0,"Kafka, Franz",1883,1924
+5827,0,"Russell, Bertrand",1872,1970
+6130,0,Homer,-750,-650
+6593,0,"Fielding, Henry",1707,1754
+6761,0,"Smollett, T. (Tobias)",1721,1771
+7142,0,Thucydides,-460,-395
+7256,0,"Henry, O.",1862,1910
+7370,0,"Locke, John",1632,1704
+8438,0,Aristotle,-384,-322
+8492,0,"Chambers, Robert W. (Robert William)",1865,1933
+8800,0,Dante Alighieri,1265,1321
+10007,0,"Le Fanu, Joseph Sheridan",1814,1873
+12342,0,"Nuttall, P. Austin",1792,1869
+14838,0,"Potter, Beatrix",1866,1943
+15399,0,"Equiano, Olaudah",1745,1797
+16389,0,"Von Arnim, Elizabeth",1866,1941
+16643,0,"Emerson, Ralph Waldo",1803,1882
+19942,0,Voltaire,1694,1778
+20203,0,"Franklin, Benjamin",1706,1790
+20968,0,Various,,
+22367,0,"Kafka, Franz",1883,1924
+23962,0,"Wu, Cheng'en",,
+24264,0,"Cao, Xueqin",1715,1763
+25344,0,"Hawthorne, Nathaniel",1804,1864
+26184,0,United States. Office of Strategic Services,,
+26225,0,"Kleiser, Grenville",1868,1953
+26471,0,"Masters, Edgar Lee",1868,1950
+27509,0,United States. Central Intelligence Agency,,
+27827,0,Vatsyayana,,
+28054,0,"Dostoyevsky, Fyodor",1821,1881
+30254,0,Anonymous,,
+33283,0,"Thompson, Silvanus P. (Silvanus Phillips)",1851,1916
+34901,0,"Mill, John Stuart",1806,1873
+36034,0,"Dostoyevsky, Fyodor",1821,1881
+37106,0,"Alcott, Louisa May",1832,1888
+37134,0,"Strunk, William",1869,1946
+40521,0,"Jamieson, John",1759,1838
+41445,0,"Shelley, Mary Wollstonecraft",1797,1851
+42324,0,"Shelley, Mary Wollstonecraft",1797,1851
+44526,0,"Haeckel, Ernst",1834,1919
+45109,0,Epictetus,55,135
+47715,0,"Shakespeare, William",1564,1616
+48155,0,"Walters, H. B. (Henry Beauchamp)",1867,1944
+48155,1,"Birch, Samuel",1813,1885
+49008,0,"Shakespeare, William",1564,1616
+49297,0,"Shakespeare, William",1564,1616
+52319,0,"Nietzsche, Friedrich Wilhelm",1844,1900
+57342,0,Diogenes Laertius,,
+57641,0,"Ollivant, Alfred",1874,1927
+57669,0,"Futrelle, Jacques",1875,1912
+57763,0,"Watanna, Onoto",1875,1954
+58585,0,"Gibran, Kahlil",1883,1931
+58820,0,"Sayers, Dorothy L. (Dorothy Leigh)",1893,1957
+58866,0,"Christie, Agatha",1890,1976
+59828,0,"Prest, Thomas Peckett",1810,1859
+59828,1,"Rymer, James Malcolm",,1884
+59892,0,"Byrne, Donn",1889,1928
+60979,0,"Lefevre, Edwin",1871,1943
+61168,0,"Christie, Agatha",1890,1976
+61262,0,"Christie, Agatha",1890,1976
+61851,0,"Dostoyevsky, Fyodor",1821,1881
+61985,0,Harrods Ltd.,,
+62215,0,"Leroux, Gaston",1868,1927
+63469,0,"Lait, Jack",1882,1954
+63469,1,"Mortimer, Lee",1904,1963
+64317,0,"Fitzgerald, F. Scott (Francis Scott)",1896,1940
+65238,0,"Christie, Agatha",1890,1976
+66446,0,"Christie, Agatha",1890,1976
+66452,0,"Kaltneker, Hans",1895,1919
+67098,0,"Milne, A. A. (Alan Alexander)",1882,1956
+67160,0,"Christie, Agatha",1890,1976
+67173,0,"Christie, Agatha",1890,1976
+67979,0,"Montgomery, L. M. (Lucy Maud)",1874,1942
+68283,0,"Lovecraft, H. P. (Howard Phillips)",1890,1937
+68957,0,Various,,
+69087,0,"Christie, Agatha",1890,1976
+69608,0,Various,,
+69700,0,"Doyle, Arthur Conan",1859,1930
+70008,0,"Sayers, Dorothy L. (Dorothy Leigh)",1893,1957
+70114,0,"Christie, Agatha",1890,1976
+70175,0,"Chesterton, G. K. (Gilbert Keith)",1874,1936
+70652,0,"Lovecraft, H. P. (Howard Phillips)",1890,1937
+70854,0,"Sidney, Philip",1554,1586
+71046,0,"Boase, Frederic",1843,1916
+72824,0,"Christie, Agatha",1890,1976
+75201,0,"Hemingway, Ernest",1899,1961
+75288,0,"Christie, Agatha",1890,1976
+76178,0,"Bannon, Ann",1932,
+76639,0,"Rousseau, Jean-Jacques",1712,1778
+76668,0,"Wright, Sewell Peaslee",1897,1970
+78005,0,"Bassett, Sara Ware",1872,1968
+78007,0,"Valkonen, Tatu",1885,1945
+78008,0,"Pekkarinen, Tatu",1892,1951
+78009,0,"Leonard, Fred Eugene",1866,1922
+78010,0,"Landon, Herman",1882,1960
+78011,0,"Sheehan, Perley Poore",1875,1943
+78012,0,"Silberrad, Una L.",1872,1955
+78013,0,Arrian,85,175
+78014,0,"Melly, George",1830,1894
+78015,0,"Melly, George",1830,1894
+78016,0,"Mumford, Lewis",1895,1990
+78017,0,"Wyss, Johann David",1743,1818
+78018,0,"Haanpää, Pentti",1905,1955
+78020,0,"Belloc, Hilaire",1870,1953
+78021,0,"Bernanos, Georges",1888,1948
+78022,0,"Rossetti, Dante Gabriel",1828,1882
+78022,1,"Rossetti, Gabriele",1783,1854
+78022,2,"Brown, Ford Madox",1821,1893
+78023,0,"Eliot, T. S. (Thomas Stearns)",1888,1965
+78024,0,"Wilder, Thornton",1897,1975
+78025,0,"Parrington, Vernon Louis",1871,1929
+78026,0,"Kyselak, Josef",1799,1831
+78027,0,"Theuriet, André",1833,1907
+78028,0,"Tuttle, W. C. (Wilbur C.)",1883,1969
+78029,0,"Le Queux, William",1864,1927
+78030,0,"Falke, Robert",1864,1948
+78031,0,"Marryat, Florence",1833,1899
+78032,0,"Gollan, John G.",,
+78033,0,"Knox, Marcus",,
+78035,0,"Whitfield, Raoul",1896,1945
+78036,0,"Mille, Pierre",1864,1941
+78039,0,"Sinclair, Upton",1878,1968
+78040,0,"Meeker, Ezra",1830,1928
+78041,0,"London, Jack",1876,1916
+78042,0,Molière,1622,1673
+78043,0,"Alden, Cynthia May Westover",1862,1931
+78044,0,"Guernsey, Lucy Ellen",1826,1899
+78045,0,"O'Brien, Charlotte Grace",1845,1909
+78046,0,"Bartlett, Frederick Orin",1876,1945
+78047,0,"Staley, Edgcumbe",1845,1903
+78048,0,"Haynes, Williams",1886,1970
+78049,0,"Järnefelt, Arvid",1861,1932
+78051,0,"Lamb, Ruth",1829,1916
+78052,0,"Unamuno, Miguel de",1864,1936
+78053,0,Great Britain. War Office,,
+78054,0,"Holt, Winifred",1870,1945
+78055,0,"Merwin, Sam, Jr.",1910,1996
+78056,0,"Francé, R. H. (Raoul Heinrich)",1874,1943
+78057,0,"Melchior, Ib",1917,2015
+78058,0,"Lehtonen, Joel",1881,1934
+78059,0,"Mendès, Catulle",1841,1909
+78060,0,"Doudney, Sarah",1843,1926
+78063,0,"Drieu La Rochelle, Pierre",1893,1945
+78064,0,"Magre, Maurice",1877,1941
+78065,0,"Brinton, Crane",1898,1968
+78066,0,"Smith, Lloyd E. (Lloyd Edwin)",1902,1971
+78067,0,"Barnum, Vance",,
+78068,0,"Hugo, Victor",1802,1885
+78069,0,"Tolstoy, Leo, graf",1828,1910
+78070,0,"Haarla, Lauri",1890,1944
+78071,0,"Hemmo, Kaarlo",1858,1940
+78072,0,"Long, Frank Belknap",1903,1994
+78073,0,"Melchior, Ib",1917,2015
+78074,0,"Froissart, Jean",,
+78075,0,"Dillon, Emile Joseph",1855,1933
+78076,0,"Munson, Gorham Bert",1896,1969
+78077,0,"Berge, Wendell",1903,1955
+78078,0,"Williams, Valentine",1883,1946
+78079,0,"Verworn, Max",1863,1921
+78080,0,"Condorcet, Jean-Antoine-Nicolas de Caritat, marquis de",1743,1794
+78080,1,"Grouvelle, Philippe-Antoine",1757,1806
+78080,2,"Hassenfratz, J. H. (Jean-Henri)",1755,1827
+78080,3,"Pressac de la Chagnaye, Louis-François-Dominique-Norbert",1751,1822
+78081,0,"Järnefelt, Arvid",1861,1932
+78083,0,Unknown,,
+78084,0,"Christie, Agatha",1890,1976
+78085,0,"Belloc, Hilaire",1870,1953
+78086,0,"Haycox, Ernest",1899,1950
+78087,0,"Lion, Marie",1855,1922
+78088,0,"Leinster, Murray",1896,1975
+78090,0,Various,,
+78091,0,"Lander, Richard",1804,1834
+78092,0,"Lander, Richard",1804,1834
+78093,0,"Mantere, Niilo",1870,1954
+78094,0,"Roberts, Walter Adolphe",1886,1962
+78096,0,"Sirén, Aatto",1873,1955
+78097,0,"Mantere, Niilo",1870,1954
+78098,0,"Mendès, Catulle",1841,1909
+78100,0,"Lehtinen, J. A.",1891,1975
+78101,0,"Frondaie, Pierre",1884,1948
+78102,0,"Sandburg, Helga",1918,2014
+78103,0,"Poate, Ernest M.",1884,1935
+78105,0,"Akutagawa, Ryūnosuke",1892,1927
+78106,0,"Machen, Arthur",1863,1947
+78107,0,"Davenport, Charles Benedict",1866,1944
+78108,0,"Stone, Grace Zaring",1891,1991
+78109,0,"Lamb, Ruth",1829,1916
+78110,0,"Jacob, Violet",1863,1946
+78111,0,"Marryat, Florence",1833,1899
+78112,0,"Carrington, Hereward",1880,1959
+78113,0,"Vuokoski, Viljami",1880,1944
+78114,0,"Belloc, Hilaire",1870,1953
+78115,0,"Sellar, Edmund Francis",1872,1918
+78116,0,"La Mar, Bud",,
+78117,0,"Richmond, W. B. (William Blake), Sir",1842,1921
+78118,0,"Barbour, Ralph Henry",1870,1944
+78120,0,"Wyke-Smith, E. A. (Edward Augustine)",1871,1935
+78121,0,"Patmore, Emily A. (Emily Augusta)",1824,1862
+78122,0,"Freeman, Edward A. (Edward Augustus)",1823,1892
+78123,0,"Feliú y Codina, José",1847,1897
+78124,0,"Sellar, Walter Carruthers",1898,1951
+78124,1,"Yeatman, Robert Julian",1897,1968
+78125,0,"Polenz, Wilhelm von",1861,1903
+78126,0,"Rolfe, Frederick",1860,1913
+78126,1,"Pirie-Gordon, C. H. C. (Charles Harry Clinton)",1883,1969
+78127,0,"Locke, William John",1863,1930
+78228,0,"Gordon Cumming, C. F. (Constance Frederica)",1837,1924
