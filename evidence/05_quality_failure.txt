@@ -1,0 +1,26 @@
+Intentional bad row -> quality checks fail the task
+run_id: manual__2026-12-09T18:39:53+00:00
+
+=== DAG tasks ===
+dag_id       | execution_date            | task_id          | state   | start_date                       | end_date
+=============+===========================+==================+=========+==================================+=================================
+quality_demo | 2026-12-09T18:39:53+00:00 | prepare_bad_copy | success | 2026-12-09T18:39:53.585615+00:00 | 2026-12-09T18:39:53.707676+00:00
+quality_demo | 2026-12-09T18:39:53+00:00 | run_checks       | failed  | 2026-12-09T18:39:54.663712+00:00 | 2026-12-09T18:39:54.783887+00:00
+quality_demo | 2026-12-09T18:39:53+00:00 | cleanup          | success | 2026-12-09T18:39:55.743809+00:00 | 2026-12-09T18:39:55.863083+00:00
+quality_demo | 2026-12-09T18:39:53+00:00 | assert_failure   | failed  | 2026-12-09T18:39:56.084665+00:00 | 2026-12-09T18:39:56.204073+00:00
+
+
+=== Check results ===
+  table_name  |    check_name    | violations | passed
+--------------+------------------+------------+--------
+ dq.books_bad | birth_year_range |          1 | f
+ dq.books_bad | death_year_order |          1 | f
+ dq.books_bad | language_format  |          1 | f
+(3 rows)
+
+=== Error from task log ===
+etl.pipeline.QualityCheckError: Проверки качества не прошли: birth_year_range: 1; death_year_order: 1; language_format: 1
+[2026-12-09T18:39:54.786+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 21 for task run_checks (Проверки качества не прошли: birth_year_range: 1; death_year_order: 1; language_format: 1; 393)
+
+=== Bad table cleaned up ===
+t

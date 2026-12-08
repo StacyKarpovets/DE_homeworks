@@ -1,0 +1,35 @@
+dbt build inside Airflow DAG
+run_id: manual__2026-12-09T18:39:28+00:00
+
+=== Key dbt log lines ===
+[2026-12-09T18:39:34.357+0000] {subprocess.py:93} INFO - 18:39:34  Found 2 models, 5 data tests, 1 source, 428 macros
+[2026-12-09T18:39:34.397+0000] {subprocess.py:93} INFO - 18:39:34  Concurrency: 4 threads (target='prod')
+[2026-12-09T18:39:34.441+0000] {subprocess.py:93} INFO - 18:39:34  1 of 7 OK created sql view model dds.stg_books ................................. [CREATE VIEW in 0.04s]
+[2026-12-09T18:39:34.479+0000] {subprocess.py:93} INFO - 18:39:34  2 of 7 PASS not_null_stg_books_book_id ......................................... [PASS in 0.04s]
+[2026-12-09T18:39:34.479+0000] {subprocess.py:93} INFO - 18:39:34  4 of 7 PASS not_null_stg_books_title ........................................... [PASS in 0.04s]
+[2026-12-09T18:39:34.480+0000] {subprocess.py:93} INFO - 18:39:34  3 of 7 PASS not_null_stg_books_download_count .................................. [PASS in 0.04s]
+[2026-12-09T18:39:34.480+0000] {subprocess.py:93} INFO - 18:39:34  5 of 7 PASS unique_stg_books_book_id ........................................... [PASS in 0.04s]
+[2026-12-09T18:39:34.509+0000] {subprocess.py:93} INFO - 18:39:34  6 of 7 OK created sql table model dds.books_by_language ........................ [SELECT 9 in 0.03s]
+[2026-12-09T18:39:34.518+0000] {subprocess.py:93} INFO - 18:39:34  7 of 7 PASS not_null_books_by_language_language ................................ [PASS in 0.01s]
+[2026-12-09T18:39:34.563+0000] {subprocess.py:93} INFO - 18:39:34  Completed successfully
+[2026-12-09T18:39:34.564+0000] {subprocess.py:93} INFO - 18:39:34  Done. PASS=7 WARN=0 ERROR=0 SKIP=0 TOTAL=7
+
+=== dbt view ===
+ rows
+------
+  352
+(1 row)
+
+=== dbt table ===
+ language | books | downloads
+----------+-------+-----------
+ en       |   306 |   8826504
+ fr       |    15 |    395235
+ fi       |    14 |    338883
+ de       |     7 |    152603
+ es       |     4 |    103256
+ zh       |     3 |     50304
+ pt       |     1 |     47118
+ eo       |     1 |     23979
+ ca       |     1 |     23965
+(9 rows)

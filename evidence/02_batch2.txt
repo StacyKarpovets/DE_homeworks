@@ -1,0 +1,79 @@
+Batch 2: incremental changes
+run_id: manual__2026-12-09T18:39:03+00:00
+
+=== DAG run ===
+dag_id               | execution_date            | task_id             | state   | start_date                       | end_date
+=====================+===========================+=====================+=========+==================================+=================================
+gutendex_incremental | 2026-12-09T18:39:03+00:00 | dbt_build           | success | 2026-12-09T18:39:08.344414+00:00 | 2026-12-09T18:39:10.064367+00:00
+gutendex_incremental | 2026-12-09T18:39:03+00:00 | extract_batch       | success | 2026-12-09T18:39:04.285966+00:00 | 2026-12-09T18:39:04.407339+00:00
+gutendex_incremental | 2026-12-09T18:39:03+00:00 | load_raw_task       | success | 2026-12-09T18:39:05.353423+00:00 | 2026-12-09T18:39:05.504215+00:00
+gutendex_incremental | 2026-12-09T18:39:03+00:00 | quality_checks_task | success | 2026-12-09T18:39:07.236929+00:00 | 2026-12-09T18:39:07.367915+00:00
+gutendex_incremental | 2026-12-09T18:39:03+00:00 | scd2_task           | success | 2026-12-09T18:39:08.348122+00:00 | 2026-12-09T18:39:08.493978+00:00
+gutendex_incremental | 2026-12-09T18:39:03+00:00 | transform_ods_task  | success | 2026-12-09T18:39:05.998876+00:00 | 2026-12-09T18:39:06.142873+00:00
+
+
+=== Raw and ODS counts ===
+ batches | raw_rows_all | raw_rows_batch2 | ods_books
+---------+--------------+-----------------+-----------
+       2 |          512 |             352 |       352
+(1 row)
+
+=== Load state ===
+ pipeline_name | last_batch_id |     last_batch_ts      |          updated_at
+---------------+---------------+------------------------+-------------------------------
+ gutendex      |             2 | 2026-11-15 00:00:00+00 | 2026-12-09 18:39:06.120907+00
+(1 row)
+
+=== ODS rows by source batch ===
+ source_batch_id | books
+-----------------+-------
+               1 |   157
+               2 |   195
+(2 rows)
+
+=== SCD2 versions ===
+ versions | current_versions
+----------+------------------
+      355 |              352
+(1 row)
+
+=== SCD2 by batch and version ===
+ batch_id | first_versions | changed_versions
+----------+----------------+------------------
+        1 |            160 |                0
+        2 |            192 |                3
+(2 rows)
+
+=== Example: book 1342 ===
+ book_id | version | download_count | batch_id |       valid_from       |        valid_to        | is_current
+---------+---------+----------------+----------+------------------------+------------------------+------------
+    1342 |       1 |         208430 |        1 | 2026-11-01 00:00:00+00 | 2026-11-15 00:00:00+00 | f
+    1342 |       2 |         209430 |        2 | 2026-11-15 00:00:00+00 |                        | t
+(2 rows)
+
+=== Quality checks ===
+       check_name       | violations | passed
+------------------------+------------+--------
+ birth_year_range       |          0 | t
+ death_year_order       |          0 | t
+ language_format        |          0 | t
+ author_count_mismatch  |          0 | t
+ subject_count_mismatch |          0 | t
+ orphan_authors         |          0 | t
+ orphan_subjects        |          0 | t
+ raw_batch_completeness |          0 | t
+(8 rows)
+
+=== dbt view and table ===
+          List of relations
+ Schema |   Name    | Type |  Owner
+--------+-----------+------+----------
+ dds    | stg_books | view | dwh_user
+(1 row)
+
+               List of relations
+ Schema |       Name        | Type  |  Owner
+--------+-------------------+-------+----------
+ dds    | books_by_language | table | dwh_user
+ dds    | books_history     | table | dwh_user
+(2 rows)

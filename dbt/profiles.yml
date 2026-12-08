@@ -1,0 +1,12 @@
+hw2_gutendex:
+  target: prod
+  outputs:
+    prod:
+      type: postgres
+      host: "{{ env_var('DWH_HOST', 'warehouse') }}"
+      port: "{{ env_var('DWH_PORT', '5432') | int }}"
+      user: "{{ env_var('DWH_USER', 'dwh_user') }}"
+      password: "{{ env_var('DWH_PASSWORD') }}"
+      dbname: "{{ env_var('DWH_DB', 'dwh') }}"
+      schema: dds
+      threads: 4

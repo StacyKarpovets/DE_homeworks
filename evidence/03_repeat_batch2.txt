@@ -1,0 +1,38 @@
+Repeat batch 2 with the same input
+run_id: manual__2026-12-09T18:39:28+00:00
+
+=== DAG run ===
+dag_id               | execution_date            | task_id             | state   | start_date                       | end_date
+=====================+===========================+=====================+=========+==================================+=================================
+gutendex_incremental | 2026-12-09T18:39:28+00:00 | load_raw_task       | success | 2026-12-09T18:39:30.512302+00:00 | 2026-12-09T18:39:30.684032+00:00
+gutendex_incremental | 2026-12-09T18:39:28+00:00 | extract_batch       | success | 2026-12-09T18:39:29.433015+00:00 | 2026-12-09T18:39:29.559022+00:00
+gutendex_incremental | 2026-12-09T18:39:28+00:00 | transform_ods_task  | success | 2026-12-09T18:39:31.349865+00:00 | 2026-12-09T18:39:31.501258+00:00
+gutendex_incremental | 2026-12-09T18:39:28+00:00 | quality_checks_task | success | 2026-12-09T18:39:32.411931+00:00 | 2026-12-09T18:39:32.562688+00:00
+gutendex_incremental | 2026-12-09T18:39:28+00:00 | scd2_task           | success | 2026-12-09T18:39:33.508661+00:00 | 2026-12-09T18:39:33.671349+00:00
+gutendex_incremental | 2026-12-09T18:39:28+00:00 | dbt_build           | success | 2026-12-09T18:39:33.499348+00:00 | 2026-12-09T18:39:35.265824+00:00
+
+
+=== Counts after repeat ===
+ batches | raw_rows_all | ods_books | scd2_versions | current_versions
+---------+--------------+-----------+---------------+------------------
+       2 |          512 |       352 |           355 |              352
+(1 row)
+
+=== Load state ===
+ pipeline_name | last_batch_id |     last_batch_ts      |          updated_at
+---------------+---------------+------------------------+-------------------------------
+ gutendex      |             2 | 2026-11-15 00:00:00+00 | 2026-12-09 18:39:31.486028+00
+(1 row)
+
+=== Duplicate keys check ===
+ duplicate_book_ids
+--------------------
+                  0
+(1 row)
+
+=== SCD2 by batch and version ===
+ batch_id | first_versions | changed_versions
+----------+----------------+------------------
+        1 |            160 |                0
+        2 |            192 |                3
+(2 rows)

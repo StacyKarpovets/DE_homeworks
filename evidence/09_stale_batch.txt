@@ -1,0 +1,10 @@
+Late batch_ts is rejected without changing data
+
+=== Test transform_ods with batch_id=3 and older batch_ts ===
+ValueError: Партия 3 опоздала: batch_ts=2026-10-01T00:00:00+00:00 меньше последнего обработанного 2026-11-15T00:00:00+00:00
+
+=== Data unchanged ===
+ ods_books | versions | last_batch_id |     last_batch_ts
+-----------+----------+---------------+------------------------
+       352 |      355 |             2 | 2026-11-15 00:00:00+00
+(1 row)

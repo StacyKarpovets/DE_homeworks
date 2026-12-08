@@ -1,0 +1,33 @@
+SCD2 history
+
+=== Versions by batch ===
+ batch_id | first_versions | changed_versions
+----------+----------------+------------------
+        1 |            160 |                0
+        2 |            192 |                3
+(2 rows)
+
+=== Book 1342: change and intervals ===
+ book_id | version | download_count | batch_id |       valid_from       |        valid_to        | is_current
+---------+---------+----------------+----------+------------------------+------------------------+------------
+    1342 |       1 |         208430 |        1 | 2026-11-01 00:00:00+00 | 2026-11-15 00:00:00+00 | f
+    1342 |       2 |         209430 |        2 | 2026-11-15 00:00:00+00 |                        | t
+(2 rows)
+
+=== One current version per book ===
+ books_with_multiple_current
+-----------------------------
+                           0
+(1 row)
+
+=== Overlapping intervals ===
+ overlaps
+----------
+        0
+(1 row)
+
+=== Repeat batch 2: no extra versions ===
+ total_versions | current_versions
+----------------+------------------
+            355 |              352
+(1 row)

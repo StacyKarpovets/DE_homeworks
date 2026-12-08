@@ -1,0 +1,26 @@
+DAG structure
+
+[2026-12-09T18:41:33.815+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags
+digraph gutendex_incremental {
+	graph [label=gutendex_incremental labelloc=t rankdir=LR]
+	dbt_build [color="#000000" fillcolor="#f0ede4" label=dbt_build shape=rectangle style="filled,rounded"]
+	extract_batch [color="#000000" fillcolor="#ffefeb" label=extract_batch shape=rectangle style="filled,rounded"]
+	load_raw_task [color="#000000" fillcolor="#ffefeb" label=load_raw_task shape=rectangle style="filled,rounded"]
+	quality_checks_task [color="#000000" fillcolor="#ffefeb" label=quality_checks_task shape=rectangle style="filled,rounded"]
+	scd2_task [color="#000000" fillcolor="#ffefeb" label=scd2_task shape=rectangle style="filled,rounded"]
+	transform_ods_task [color="#000000" fillcolor="#ffefeb" label=transform_ods_task shape=rectangle style="filled,rounded"]
+	extract_batch -> load_raw_task
+	load_raw_task -> transform_ods_task
+	quality_checks_task -> dbt_build
+	quality_checks_task -> scd2_task
+	transform_ods_task -> quality_checks_task
+}
+
+
+=== Task list ===
+<Task(_PythonDecoratedOperator): extract_batch>
+    <Task(_PythonDecoratedOperator): load_raw_task>
+        <Task(_PythonDecoratedOperator): transform_ods_task>
+            <Task(_PythonDecoratedOperator): quality_checks_task>
+                <Task(BashOperator): dbt_build>
+                <Task(_PythonDecoratedOperator): scd2_task>

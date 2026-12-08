@@ -1,0 +1,19 @@
+# Секреты
+.env
+
+# Airflow
+logs/
+dbt/target/
+dbt/logs/
+dbt/dbt_packages/
+dbt/.user.yml
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Данные и служебные файлы
+*.log
+.DS_Store

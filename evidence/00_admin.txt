@@ -1,0 +1,9 @@
+Admin user is created from environment
+
+=== Compose env ===
+      AIRFLOW_ADMIN_USER: admin
+
+=== Users ===
+id | username | email             | first_name | last_name | roles
+===+==========+===================+============+===========+======
+1  | admin    | admin@example.com | Admin      | Admin     | Admin

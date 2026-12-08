@@ -1,0 +1,30 @@
+version: 2
+
+sources:
+  - name: ods
+    description: "Очищенный слой, который наполняет Airflow"
+    schema: ods
+    tables:
+      - name: books
+
+models:
+  - name: stg_books
+    description: "Книги из ODS с нужными для dbt полями"
+    columns:
+      - name: book_id
+        tests:
+          - unique
+          - not_null
+      - name: title
+        tests:
+          - not_null
+      - name: download_count
+        tests:
+          - not_null
+
+  - name: books_by_language
+    description: "Количество книг и скачиваний по языкам"
+    columns:
+      - name: language
+        tests:
+          - not_null

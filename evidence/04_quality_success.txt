@@ -1,0 +1,14 @@
+Quality checks on real ODS data
+run_id: manual__2026-12-09T18:39:28+00:00
+
+              run_id               |       check_name       | violations | passed
+-----------------------------------+------------------------+------------+--------
+ manual__2026-12-09T18:39:28+00:00 | birth_year_range       |          0 | t
+ manual__2026-12-09T18:39:28+00:00 | death_year_order       |          0 | t
+ manual__2026-12-09T18:39:28+00:00 | language_format        |          0 | t
+ manual__2026-12-09T18:39:28+00:00 | author_count_mismatch  |          0 | t
+ manual__2026-12-09T18:39:28+00:00 | subject_count_mismatch |          0 | t
+ manual__2026-12-09T18:39:28+00:00 | orphan_authors         |          0 | t
+ manual__2026-12-09T18:39:28+00:00 | orphan_subjects        |          0 | t
+ manual__2026-12-09T18:39:28+00:00 | raw_batch_completeness |          0 | t
+(8 rows)
