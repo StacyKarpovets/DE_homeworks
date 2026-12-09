@@ -1,0 +1,63 @@
+name: ${COMPOSE_PROJECT_NAME:-hw3}
+
+services:
+  warehouse:
+    image: postgres:15.6
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${DWH_USER}
+      POSTGRES_PASSWORD: ${DWH_PASSWORD}
+      POSTGRES_DB: ${DWH_DB}
+    ports:
+      - "127.0.0.1:5436:5432"
+    volumes:
+      - hw3_dwh:/var/lib/postgresql/data
+      - ./sql/init.sql:/docker-entrypoint-initdb.d/01_init.sql:ro
+      - ./sample_data:/sample_data:ro
+      - ./sql:/sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${DWH_USER} -d ${DWH_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  mart-build:
+    image: postgres:15.6
+    depends_on:
+      warehouse:
+        condition: service_healthy
+    environment:
+      PGPASSWORD: ${DWH_PASSWORD}
+    volumes:
+      - ./sql:/sql:ro
+    entrypoint: ["/bin/sh", "-c"]
+    command: ["psql -h warehouse -U ${DWH_USER} -d ${DWH_DB} -v ON_ERROR_STOP=1 -f /sql/mart.sql"]
+
+  grafana:
+    image: grafana/grafana:11.2.0
+    restart: unless-stopped
+    depends_on:
+      mart-build:
+        condition: service_completed_successfully
+      warehouse:
+        condition: service_healthy
+    environment:
+      GF_AUTH_ANONYMOUS_ENABLED: "true"
+      GF_AUTH_ANONYMOUS_ORG_ROLE: Viewer
+      GF_AUTH_DISABLE_LOGIN_FORM: "true"
+      GF_SECURITY_ALLOW_EMBEDDING: "true"
+      GF_USERS_ALLOW_SIGN_UP: "false"
+      GF_DASHBOARDS_DEFAULT_HOME_DASHBOARD_PATH: /var/lib/grafana/dashboards/hw3.json
+      DWH_USER: ${DWH_USER}
+      DWH_PASSWORD: ${DWH_PASSWORD}
+      DWH_DB: ${DWH_DB}
+    ports:
+      - "127.0.0.1:3001:3000"
+    volumes:
+      - grafana_data:/var/lib/grafana
+      - ./grafana/provisioning:/etc/grafana/provisioning:ro
+      - ./grafana/dashboards:/var/lib/grafana/dashboards:ro
+
+volumes:
+  hw3_dwh:
+  grafana_data:

@@ -1,0 +1,18 @@
+apiVersion: 1
+
+datasources:
+  - name: HW3 Postgres
+    uid: hw3-postgres
+    type: postgres
+    access: proxy
+    url: warehouse:5432
+    database: ${DWH_DB}
+    user: ${DWH_USER}
+    isDefault: true
+    editable: true
+    secureJsonData:
+      password: ${DWH_PASSWORD}
+    jsonData:
+      sslmode: disable
+      postgresVersion: 1500
+      timescaledb: false
