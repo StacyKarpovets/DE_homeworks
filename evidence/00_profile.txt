@@ -1,0 +1,6 @@
+ODS profile
+
+ books | author_links | unique_author_names | subject_links | unique_subjects
+-------+--------------+---------------------+---------------+-----------------
+   352 |          346 |                 243 |          1285 |             759
+(1 row)

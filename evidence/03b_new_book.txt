@@ -1,0 +1,137 @@
+=== Before new book ===
+ language | books | author_count | downloads
+----------+-------+--------------+-----------
+ de       |     7 |            7 |    152603
+ fr       |    15 |           12 |    395235
+(2 rows)
+
+ demo_subject_rows
+-------------------
+                 0
+(1 row)
+
+=== Insert new ODS book with new language and subject ===
+INSERT 0 1
+INSERT 0 1
+=== Incremental: new book ===
+BEGIN
+SELECT 1
+SELECT 0
+SELECT 1
+SELECT 1
+SELECT 1
+INSERT 0 1
+DELETE 0
+DELETE 0
+INSERT 0 1
+DELETE 0
+INSERT 0 1
+DELETE 1
+INSERT 0 1
+INSERT 0 1
+COMMIT
+ language | books | author_count | downloads
+----------+-------+--------------+-----------
+ de       |     7 |            7 |    152603
+ fr       |    16 |           12 |    407580
+(2 rows)
+
+   subject    | language | book_count | total_downloads
+--------------+----------+------------+-----------------
+ Demo subject | fr       |          1 |           12345
+(1 row)
+
+=== Change language and subject of the demo book ===
+UPDATE 1
+DELETE 1
+INSERT 0 1
+=== Incremental: old group removed, new group added ===
+BEGIN
+SELECT 1
+SELECT 0
+SELECT 1
+SELECT 2
+SELECT 2
+INSERT 0 1
+DELETE 0
+DELETE 1
+INSERT 0 1
+DELETE 1
+INSERT 0 1
+DELETE 2
+INSERT 0 2
+INSERT 0 1
+COMMIT
+ language | books | author_count | downloads
+----------+-------+--------------+-----------
+ de       |     8 |            7 |    164948
+ fr       |    15 |           12 |    395235
+(2 rows)
+
+       subject        | language | book_count | total_downloads
+----------------------+----------+------------+-----------------
+ Demo changed subject | de       |          1 |           12345
+(1 row)
+
+=== Repeat on the same input ===
+BEGIN
+SELECT 0
+SELECT 0
+SELECT 0
+SELECT 0
+SELECT 0
+INSERT 0 0
+DELETE 0
+DELETE 0
+INSERT 0 0
+DELETE 0
+INSERT 0 0
+DELETE 0
+INSERT 0 0
+INSERT 0 1
+COMMIT
+ language | books | author_count | downloads
+----------+-------+--------------+-----------
+ de       |     8 |            7 |    164948
+ fr       |    15 |           12 |    395235
+(2 rows)
+
+=== Delete demo book and run incremental deletion ===
+DELETE 1
+BEGIN
+SELECT 0
+SELECT 1
+SELECT 1
+SELECT 1
+SELECT 1
+INSERT 0 0
+DELETE 1
+DELETE 1
+INSERT 0 0
+DELETE 1
+INSERT 0 0
+DELETE 1
+INSERT 0 1
+INSERT 0 1
+COMMIT
+ language | books | author_count | downloads
+----------+-------+--------------+-----------
+ de       |     7 |            7 |    152603
+ fr       |    15 |           12 |    395235
+(2 rows)
+
+ demo_subject_rows
+-------------------
+                 0
+(1 row)
+
+=== Full rebuild restores the original sample ===
+psql:/sql/mart.sql:7: NOTICE:  column "author_count" of relation "language_totals" already exists, skipping
+psql:/sql/mart.sql:10: NOTICE:  column "source_hash" of relation "book_metrics" already exists, skipping
+psql:/sql/mart.sql:17: NOTICE:  relation "book_subject_map" already exists, skipping
+psql:/sql/mart.sql:20: NOTICE:  relation "idx_book_subject_map_group" already exists, skipping
+ language | books | author_count | downloads
+----------+-------+--------------+-----------
+ de       |     7 |            7 |    152603
+ fr       |    15 |           12 |    395235
+(2 rows)

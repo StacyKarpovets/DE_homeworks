@@ -1,0 +1,24 @@
+Mart rows and keys
+
+ books | unique_keys
+-------+-------------
+   352 |         352
+(1 row)
+
+ book_id |                  title                  | language | download_count
+---------+-----------------------------------------+----------+----------------
+    1342 | Pride and Prejudice                     | en       |         209430
+      84 | Frankenstein; or, The modern Prometheus | en       |         183729
+    2701 | Moby Dick; Or, The Whale                | en       |         173569
+      11 | Alice's Adventures in Wonderland        | en       |         121623
+    1661 | The Adventures of Sherlock Holmes       | en       |          96353
+(5 rows)
+
+            subject            | language | book_count | total_downloads | avg_downloads
+-------------------------------+----------+------------+-----------------+---------------
+ England -- Fiction            | en       |         19 |          832917 |      43837.74
+ Psychological fiction         | en       |         16 |          732372 |      45773.25
+ Young women -- Fiction        | en       |         15 |          700299 |      46686.60
+ Detective and mystery stories | en       |         26 |          695387 |      26745.65
+ Love stories                  | en       |         13 |          599919 |      46147.62
+(5 rows)

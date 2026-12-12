@@ -1,0 +1,48 @@
+Full mart rebuild twice
+
+=== First rebuild ===
+BEGIN
+psql:/sql/mart.sql:7: NOTICE:  column "author_count" of relation "language_totals" already exists, skipping
+psql:ALTER TABLE
+/sql/mart.sql:14: NOTICE:  relation "book_subject_map" already exists, skipping
+CREATE TABLE
+psql:/sql/mart.sql:17: NOTICE:  relation "idx_book_subject_map_group" already exists, skipping
+CREATE INDEX
+TRUNCATE TABLE
+INSERT 0 352
+INSERT 0 1285
+INSERT 0 791
+INSERT 0 9
+INSERT 0 1
+COMMIT
+ANALYZE
+ANALYZE
+ANALYZE
+ books | map_rows | subject_groups | languages | downloads
+-------+----------+----------------+-----------+-----------
+   352 |     1285 |            791 |         9 |   9961847
+(1 row)
+
+
+=== Second rebuild ===
+BEGIN
+ALTER TABLE
+psql:/sql/mart.sql:7: NOTICE:  column "author_count" of relation "language_totals" already exists, skipping
+psql:/sql/mart.sql:14: NOTICE:  relation "book_subject_map" already exists, skipping
+CREATE TABLE
+psql:/sql/mart.sql:17: NOTICE:  relation "idx_book_subject_map_group" already exists, skipping
+CREATE INDEX
+TRUNCATE TABLE
+INSERT 0 352
+INSERT 0 1285
+INSERT 0 791
+INSERT 0 9
+INSERT 0 1
+COMMIT
+ANALYZE
+ANALYZE
+ANALYZE
+ books | map_rows | subject_groups | languages | downloads
+-------+----------+----------------+-----------+-----------
+   352 |     1285 |            791 |         9 |   9961847
+(1 row)

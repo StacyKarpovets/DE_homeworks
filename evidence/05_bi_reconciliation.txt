@@ -1,0 +1,6 @@
+BI reconciliation for language=fr
+
+ books | downloads | avg_downloads
+-------+-----------+---------------
+    15 |    395235 |      26349.00
+(1 row)

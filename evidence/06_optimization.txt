@@ -1,0 +1,38 @@
+=== Build benchmark x100 ===
+psql:/sql/benchmark.sql:4: NOTICE:  schema "benchmark" does not exist, skipping
+ rows
+-------
+ 35200
+(1 row)
+
+=== Before: aggregate 35 200 rows ===
+                                                      QUERY PLAN
+-----------------------------------------------------------------------------------------------------------------------
+ HashAggregate  (cost=1457.00..1457.09 rows=9 width=19) (actual time=4.613..4.614 rows=9 loops=1)
+   Group Key: language
+   Batches: 1  Memory Usage: 24kB
+   Buffers: shared hit=841
+   ->  Seq Scan on book_metrics  (cost=0.00..1193.00 rows=35200 width=7) (actual time=0.004..1.505 rows=35200 loops=1)
+         Buffers: shared hit=841
+ Planning:
+   Buffers: shared hit=43
+ Planning Time: 0.085 ms
+ Execution Time: 4.649 ms
+(10 rows)
+
+=== After: read 9 pre-aggregated rows ===
+                                                QUERY PLAN
+----------------------------------------------------------------------------------------------------------
+ Seq Scan on language_totals  (cost=0.00..1.09 rows=9 width=19) (actual time=0.002..0.003 rows=9 loops=1)
+   Buffers: shared hit=1
+ Planning:
+   Buffers: shared hit=26
+ Planning Time: 0.063 ms
+ Execution Time: 0.016 ms
+(6 rows)
+
+=== Same result ===
+ languages | books | downloads
+-----------+-------+-----------
+         9 | 35200 | 996184700
+(1 row)

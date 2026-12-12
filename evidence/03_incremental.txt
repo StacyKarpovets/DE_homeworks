@@ -1,0 +1,85 @@
+=== Before incremental update ===
+ language | books | downloads
+----------+-------+-----------
+ en       |   306 |   8826504
+(1 row)
+
+        subject         | total_downloads
+------------------------+-----------------
+ England -- Fiction     |          832917
+ Young women -- Fiction |          700299
+ Love stories           |          599919
+ Domestic fiction       |          544571
+ Sisters -- Fiction     |          365763
+(5 rows)
+
+=== Change one ODS row ===
+UPDATE 1
+=== Incremental refresh ===
+BEGIN
+SELECT 1
+SELECT 0
+SELECT 1
+SELECT 7
+SELECT 1
+INSERT 0 1
+DELETE 0
+DELETE 7
+INSERT 0 7
+DELETE 7
+INSERT 0 7
+DELETE 1
+INSERT 0 1
+INSERT 0 1
+COMMIT
+ language | books | downloads
+----------+-------+-----------
+ en       |   306 |   8827504
+(1 row)
+
+        subject         | total_downloads
+------------------------+-----------------
+ England -- Fiction     |          833917
+ Young women -- Fiction |          701299
+ Love stories           |          600919
+ Domestic fiction       |          545571
+ Sisters -- Fiction     |          366763
+(5 rows)
+
+=== Repeat on the same input ===
+BEGIN
+SELECT 0
+SELECT 0
+SELECT 0
+SELECT 0
+SELECT 0
+INSERT 0 0
+DELETE 0
+DELETE 0
+INSERT 0 0
+DELETE 0
+INSERT 0 0
+DELETE 0
+INSERT 0 0
+INSERT 0 1
+COMMIT
+ language | books | downloads
+----------+-------+-----------
+ en       |   306 |   8827504
+(1 row)
+
+ books | downloads
+-------+-----------
+   352 |   9962847
+(1 row)
+
+=== Restore sample and rebuild full mart ===
+UPDATE 1
+psql:/sql/mart.sql:7: NOTICE:  column "author_count" of relation "language_totals" already exists, skipping
+psql:/sql/mart.sql:10: NOTICE:  column "source_hash" of relation "book_metrics" already exists, skipping
+psql:/sql/mart.sql:17: NOTICE:  relation "book_subject_map" already exists, skipping
+psql:/sql/mart.sql:20: NOTICE:  relation "idx_book_subject_map_group" already exists, skipping
+ language | books | downloads
+----------+-------+-----------
+ en       |   306 |   8826504
+(1 row)

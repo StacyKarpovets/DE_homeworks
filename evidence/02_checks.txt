@@ -1,0 +1,27 @@
+SET
+psql:/sql/checks.sql:20: NOTICE:  PASS book_count
+DO
+psql:/sql/checks.sql:40: NOTICE:  PASS book_key_unique_not_null
+DO
+psql:/sql/checks.sql:59: NOTICE:  PASS book_required_fields
+DO
+psql:/sql/checks.sql:81: NOTICE:  PASS book_key_sets_match
+DO
+psql:/sql/checks.sql:105: NOTICE:  PASS book_subject_map_match
+DO
+psql:/sql/checks.sql:125: NOTICE:  PASS subject_count_match
+DO
+psql:/sql/checks.sql:141: NOTICE:  PASS downloads_total
+DO
+psql:/sql/checks.sql:167: NOTICE:  PASS language_totals_match
+DO
+psql:/sql/checks.sql:182: NOTICE:  PASS language_totals_avg
+DO
+psql:/sql/checks.sql:210: NOTICE:  PASS subject_metrics_match
+DO
+psql:/sql/checks.sql:225: NOTICE:  PASS subject_avg_calc
+DO
+ books | downloads | avg_downloads
+-------+-----------+---------------
+   352 |   9961847 |      28300.70
+(1 row)
