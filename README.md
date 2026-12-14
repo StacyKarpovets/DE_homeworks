@@ -49,7 +49,7 @@ mart.language_totals: одна строка на язык. Показатели:
 
 mart.book_subject_map: служебная bridge-таблица, одна строка на пару book_id + subject с текущим language. Нужна для инкремента: по ней находятся старые группы subject+language, которые надо пересчитать после смены языка или набора тем.
 
-Физическое представление: таблицы PostgreSQL. Полный пересчёт выполняется скриптом sql/mart.sql в одной транзакции. Повторный запуск очищает и заново заполняет таблицы, поэтому не накапливает строки и показатели.
+Физическое представление: таблицы PostgreSQL. Основная заливка в sql/mart.sql идёт в одной транзакции, после COMMIT отдельно ставятся NOT NULL и ANALYZE. Повторный запуск очищает и заново заполняет таблицы, поэтому строки и показатели не накапливаются.
 
 ## Схема пути данных
 
@@ -78,7 +78,7 @@ flowchart LR
 
 Фильтр дашборда: language. Значение All означает все языки, выбор конкретного языка меняет все карточки.
 
-В витрину включаются все 352 книги ODS без исключений. NULL language нормализуется в unknown, birth_year остаётся NULL, а author_era для такого автора становится unknown. Книги без автора сохраняются с пустым primary_author.
+В витрину включаются все 352 книги ODS без исключений. NULL language нормализуется в unknown, birth_year остаётся NULL, а author_era для такого автора становится unknown. Книги без автора сохраняются с NULL в primary_author.
 
 Выбраны таблицы, а не view: витрина пересчитывается полным refresh, BI делает повторяющиеся агрегаты, а language_totals заранее сворачивает 352 книги в 9 строк. View пересчитывал бы соединения и агрегации на каждый запрос дашборда.
 
@@ -114,7 +114,7 @@ Grafana подключена к PostgreSQL и читает витрину.
 ### Настройки
 
 ```bash
-cd hw3
+cd DE_homeworks
 cp .env.example .env
 ```
 
@@ -157,13 +157,14 @@ scripts/run_checks.sh запускает sql/checks.sql с ON_ERROR_STOP=1. Пр
 2. book_key_unique_not_null: book_id уникален и не NULL в витрине.
 3. book_required_fields: title, language, download_count, updated_at и source_hash заполнены.
 4. book_key_sets_match: множества book_id в ODS и витрине совпадают, проверка через EXCEPT с двух сторон.
-5. book_subject_map_match: bridge-таблица совпадает с ODS по book_id, subject и language.
-6. subject_count_match: subject_count в mart.book_metrics совпадает с числом строк в ods.book_subjects.
-7. downloads_total: сумма скачиваний в витрине совпадает с ODS.
-8. language_totals_match: books, author_count и downloads в language_totals совпадают с агрегацией book_metrics.
-9. language_totals_avg: avg_downloads в language_totals равен downloads / books.
-10. subject_metrics_match: book_count, author_count и total_downloads по темам совпадают с ODS.
-11. subject_avg_calc: avg_downloads равен total_downloads / book_count.
+5. book_rows_match: построчная сверка book_metrics с ODS по полям книги, через EXCEPT с двух сторон.
+6. book_subject_map_match: bridge-таблица совпадает с ODS по book_id, subject и language.
+7. subject_count_match: subject_count в mart.book_metrics совпадает с числом строк в ods.book_subjects.
+8. downloads_total: сумма скачиваний в витрине совпадает с ODS.
+9. language_totals_match: books, author_count и downloads в language_totals совпадают с агрегацией book_metrics.
+10. language_totals_avg: avg_downloads в language_totals равен downloads / books.
+11. subject_metrics_match: book_count, author_count и total_downloads по темам совпадают с ODS.
+12. subject_avg_calc: avg_downloads равен total_downloads / book_count.
 
 Успешный запуск: evidence/02_checks.txt.
 
@@ -218,7 +219,7 @@ sql/incremental.sql сравнивает source_hash книг в ODS и mart.boo
 |---|---|
 | evidence/00_profile.txt | Профиль ODS: книги, связи авторов и тем |
 | evidence/01_mart_rows.txt | Строки витрины, ключи и топ тем |
-| evidence/02_checks.txt | Одиннадцать автоматических проверок |
+| evidence/02_checks.txt | Двенадцать автоматических проверок |
 | evidence/03_incremental.txt | Инкремент, затронутые группы и повтор |
 | evidence/03b_new_book.txt | Новая книга, смена языка и темы, удаление, повтор |
 | evidence/04_repeat_rebuild.txt | Два полных пересчёта с одинаковым итогом |

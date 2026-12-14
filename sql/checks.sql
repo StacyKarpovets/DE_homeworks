@@ -3,6 +3,8 @@
 
 SET client_min_messages = notice;
 
+TRUNCATE dq.check_results;
+
 DO $$
 DECLARE
     v BIGINT;
@@ -78,6 +80,38 @@ BEGIN
         RAISE EXCEPTION 'book key sets differ: %', v;
     END IF;
     RAISE NOTICE 'PASS book_key_sets_match';
+END $$;
+
+DO $$
+DECLARE
+    v BIGINT;
+BEGIN
+    SELECT COUNT(*) INTO v
+    FROM (
+        (SELECT book_id, title, primary_author, COALESCE(language, 'unknown'),
+                birth_year, death_year, subject_count, download_count,
+                is_copyright, has_epub, has_html, source_hash
+         FROM ods.books
+         EXCEPT
+         SELECT book_id, title, primary_author, language, birth_year, death_year,
+                subject_count, download_count, is_copyright, has_epub, has_html, source_hash
+         FROM mart.book_metrics)
+        UNION ALL
+        (SELECT book_id, title, primary_author, language, birth_year, death_year,
+                subject_count, download_count, is_copyright, has_epub, has_html, source_hash
+         FROM mart.book_metrics
+         EXCEPT
+         SELECT book_id, title, primary_author, COALESCE(language, 'unknown'),
+                birth_year, death_year, subject_count, download_count,
+                is_copyright, has_epub, has_html, source_hash
+         FROM ods.books)
+    ) t;
+    INSERT INTO dq.check_results (check_name, violations, passed)
+    VALUES ('book_rows_match', v, v = 0);
+    IF v <> 0 THEN
+        RAISE EXCEPTION 'book rows differ: %', v;
+    END IF;
+    RAISE NOTICE 'PASS book_rows_match';
 END $$;
 
 DO $$
