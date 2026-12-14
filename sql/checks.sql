@@ -90,20 +90,38 @@ BEGIN
     FROM (
         (SELECT book_id, title, primary_author, COALESCE(language, 'unknown'),
                 birth_year, death_year, subject_count, download_count,
-                is_copyright, has_epub, has_html, source_hash
+                is_copyright, has_epub, has_html, source_hash,
+                CASE
+                    WHEN birth_year IS NULL THEN 'unknown'
+                    WHEN birth_year < 1700 THEN 'before 1700'
+                    WHEN birth_year < 1800 THEN '1700-1799'
+                    WHEN birth_year < 1850 THEN '1800-1849'
+                    WHEN birth_year < 1900 THEN '1850-1899'
+                    ELSE '1900+'
+                END
          FROM ods.books
          EXCEPT
          SELECT book_id, title, primary_author, language, birth_year, death_year,
-                subject_count, download_count, is_copyright, has_epub, has_html, source_hash
+                subject_count, download_count, is_copyright, has_epub, has_html,
+                source_hash, author_era
          FROM mart.book_metrics)
         UNION ALL
         (SELECT book_id, title, primary_author, language, birth_year, death_year,
-                subject_count, download_count, is_copyright, has_epub, has_html, source_hash
+                subject_count, download_count, is_copyright, has_epub, has_html,
+                source_hash, author_era
          FROM mart.book_metrics
          EXCEPT
          SELECT book_id, title, primary_author, COALESCE(language, 'unknown'),
                 birth_year, death_year, subject_count, download_count,
-                is_copyright, has_epub, has_html, source_hash
+                is_copyright, has_epub, has_html, source_hash,
+                CASE
+                    WHEN birth_year IS NULL THEN 'unknown'
+                    WHEN birth_year < 1700 THEN 'before 1700'
+                    WHEN birth_year < 1800 THEN '1700-1799'
+                    WHEN birth_year < 1850 THEN '1800-1849'
+                    WHEN birth_year < 1900 THEN '1850-1899'
+                    ELSE '1900+'
+                END
          FROM ods.books)
     ) t;
     INSERT INTO dq.check_results (check_name, violations, passed)

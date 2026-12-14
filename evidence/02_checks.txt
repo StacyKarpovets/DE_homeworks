@@ -8,21 +8,21 @@ psql:/sql/checks.sql:61: NOTICE:  PASS book_required_fields
 DO
 psql:/sql/checks.sql:83: NOTICE:  PASS book_key_sets_match
 DO
-psql:/sql/checks.sql:115: NOTICE:  PASS book_rows_match
+psql:/sql/checks.sql:133: NOTICE:  PASS book_rows_match
 DO
-psql:/sql/checks.sql:139: NOTICE:  PASS book_subject_map_match
+psql:/sql/checks.sql:157: NOTICE:  PASS book_subject_map_match
 DO
-psql:/sql/checks.sql:159: NOTICE:  PASS subject_count_match
+psql:/sql/checks.sql:177: NOTICE:  PASS subject_count_match
 DO
-psql:/sql/checks.sql:175: NOTICE:  PASS downloads_total
+psql:/sql/checks.sql:193: NOTICE:  PASS downloads_total
 DO
-psql:/sql/checks.sql:201: NOTICE:  PASS language_totals_match
+psql:/sql/checks.sql:219: NOTICE:  PASS language_totals_match
 DO
-psql:/sql/checks.sql:216: NOTICE:  PASS language_totals_avg
+psql:/sql/checks.sql:234: NOTICE:  PASS language_totals_avg
 DO
-psql:/sql/checks.sql:244: NOTICE:  PASS subject_metrics_match
+psql:/sql/checks.sql:262: NOTICE:  PASS subject_metrics_match
 DO
-psql:/sql/checks.sql:259: NOTICE:  PASS subject_avg_calc
+psql:/sql/checks.sql:277: NOTICE:  PASS subject_avg_calc
 DO
  books | downloads | avg_downloads 
 -------+-----------+---------------

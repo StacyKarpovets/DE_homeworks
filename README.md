@@ -73,7 +73,7 @@ flowchart LR
 - avg_downloads: downloads / books, среднее именно по книгам, а не среднее средних.
 - book_count в парах subject + language: count(distinct book_id) по теме и языку.
 - author_count в парах subject + language: count(distinct primary_author) по теме и языку.
-- author_era: эпоха по году рождения первого автора, unknown при отсутствии года.
+- author_era: эпоха по году рождения первого автора: before 1700, 1700-1799, 1800-1849, 1850-1899, 1900+, unknown при отсутствии года.
 - language: первый язык книги, unknown при отсутствии языка.
 
 Фильтр дашборда: language. Значение All означает все языки, выбор конкретного языка меняет все карточки.
@@ -248,7 +248,7 @@ sql/incremental.sql сравнивает source_hash книг в ODS и mart.boo
 ## Структура
 
 ```text
-hw3/
+DE_homeworks/
 ├── README.md
 ├── .env.example
 ├── .gitignore
